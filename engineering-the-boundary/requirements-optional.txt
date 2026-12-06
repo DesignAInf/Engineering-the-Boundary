@@ -1,0 +1,5 @@
+# PDF tools in code/figures/ (verify_pdfs.py, extract_fig_horizon_values.py)
+pymupdf>=1.24
+pypdf>=4.0
+# original DMBD comparison only (Simulation 3; tested with PyTorch 2.14.1, CPU)
+torch>=2.0

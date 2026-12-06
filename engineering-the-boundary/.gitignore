@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+.venv/
+venv/
+env/
+figs/
+*.pkl
+*.log
+code/sim6/fig_sim6_*
+code/sim5/out/fig_sim5_*
+code/sim4/fig_sim4_strengthened.*
+code/sim4/strengthened_run/
+code/fig_sim3_*

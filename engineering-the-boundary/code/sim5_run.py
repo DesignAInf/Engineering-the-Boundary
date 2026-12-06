@@ -1,3 +1,4 @@
+import os
 from paths import FIGDIR, RESDIR
 import json, sys, time
 import numpy as np
@@ -80,7 +81,7 @@ if __name__ == "__main__":
     key = lambda j: (j[0], j[1], j[2], j[3], json.dumps({k: v for k, v in j[4].items() if k != "track_delay"}, sort_keys=True))
     jobs = [j for j in jobs if key(j) not in done]
     print("remaining", len(jobs), flush=True)
-    with Pool(2, maxtasksperchild=4) as p, open(RESDIR + "thermal_results" + TAG + ".jsonl", "a") as f:
+    with Pool(int(os.environ.get("ETB_WORKERS", "3")), maxtasksperchild=4) as p, open(RESDIR + "thermal_results" + TAG + ".jsonl", "a") as f:
         for res in p.imap_unordered(job, jobs):
             f.write(json.dumps(res) + "\n"); f.flush()
     res = [json.loads(l) for l in open(RESDIR + "thermal_results" + TAG + ".jsonl")]

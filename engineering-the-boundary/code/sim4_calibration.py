@@ -1,3 +1,4 @@
+import os
 from paths import FIGDIR, RESDIR
 import numpy as np, json
 import sim4_foraging_agents as S
@@ -9,7 +10,7 @@ def cell(args):
     return (L,k,out["BE"][0]["net"]-out["PA"][0]["net"])
 if __name__=="__main__":
     jobs=[(L,k,s) for L in [25,50,np.inf] for k in [1.0,3.0,10.0] for s in range(12)]
-    with Pool(2) as p: r=p.map(cell,jobs)
+    with Pool(int(os.environ.get("ETB_WORKERS", "3"))) as p: r=p.map(cell,jobs)
     res={}
     for L in [25,50,np.inf]:
         for k in [1.0,3.0,10.0]:

@@ -15,6 +15,7 @@ where breach(u) is the detector's element-level evidence that the target partiti
 
 Detection = MiniDMBD with a focused prior on the target partition.
 """
+import os
 from paths import FIGDIR, RESDIR
 import itertools, json, sys, time
 import numpy as np
@@ -98,7 +99,7 @@ if __name__ == "__main__":
     for R in [(3,), (2, 3), (1, 2, 3), (0, 1, 2, 3)]:
         options.append(((), R))
     jobs = [(S, R, seed) for (S, R) in options for seed in range(3)]
-    with Pool(2) as p:
+    with Pool(int(os.environ.get("ETB_WORKERS", "3"))) as p:
         res = p.map(fit_logq, jobs)
     json.dump(res, open(RESDIR + "inversion_results.json", "w"), indent=0)
     print("done %.0f s" % (time.time() - t0))

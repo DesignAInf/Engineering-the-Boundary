@@ -1,0 +1,96 @@
+% Figure "routes": the two routes of blanket engineering: legend row, bold panel
+% letters, redrawn boundary in (c) drawn as a thick orange dashed curve (old boundary ghosted).
+% Designed for inclusion at 0.8\textwidth (scale ~0.79): smallest text is \small (~7 pt printed).
+\documentclass[tikz,border=2pt]{standalone}
+\usepackage{amsmath,amssymb}
+\usepackage{lmodern}
+\usetikzlibrary{arrows.meta,calc}
+\definecolor{intc}{RGB}{222,222,255}
+\definecolor{intd}{RGB}{0,0,140}
+\definecolor{bndc}{RGB}{255,204,153}
+\definecolor{bndd}{RGB}{200,100,30}
+\definecolor{extc}{RGB}{215,215,215}
+\definecolor{leak}{RGB}{190,0,0}
+\definecolor{leakfade}{RGB}{235,175,175}
+\definecolor{through}{RGB}{185,95,0}
+\begin{document}
+\begin{tikzpicture}[font=\small,
+  bnode/.style={circle,draw=bndd,fill=bndc,inner sep=0pt,minimum size=5pt,thin},
+  enode/.style={circle,draw=black!60,fill=extc,inner sep=0pt,minimum size=6pt,thin},
+  xnode/.style={circle,draw=intd,fill=intc,minimum size=10.5mm,inner sep=0pt},
+  oldbnd/.style={black!35,dashed},
+  newbnd/.style={bndd,line width=1.3pt,dash pattern=on 4pt off 2pt}]
+\def\R{1.05}
+% boundary node angles (no node on the right, where the fixed leak crosses)
+\def\bangles{90,45,135,172,230,310,270}
+% ----- common skeleton: #1 = x offset
+\newcommand{\skeleton}[1]{%
+  \foreach \a in \bangles {\node[bnode] at ($(#1,0)+(\a:\R)$) {};}
+  \node[enode] (eL) at ($(#1,0)+(-1.95,-0.55)$) {};
+  \node[enode] (eB) at ($(#1,0)+(0.25,-1.9)$) {};
+  \draw[black!45] (eL) -- ($(#1,0)+(172:\R)$);
+  \draw[black!45] (eB) -- ($(#1,0)+(270:\R)$);
+}
+% ===================== (a) leaky boundary
+\begin{scope}
+  \draw[oldbnd] (0,0) circle (\R);
+  \skeleton{0}
+  \node[enode] (eR) at (1.95,0.55) {};
+  \draw[black!45] (eR) -- (45:\R);
+  \node[xnode] (X) at (0,0) {$X$};
+  \draw[leak,very thick] (X.east) ++(0,0.12) -- (eR);
+  \draw[leak,very thick,dashed] (X.south west) to[out=200,in=15] (eL);
+  \node[anchor=base] at (0,-2.5) {\textbf{a}\ \ leaky boundary:\ $\Delta>0$};
+\end{scope}
+% ===================== (b) tightening: controllable coupling decays
+\begin{scope}[xshift=5.6cm]
+  \draw[oldbnd] (0,0) circle (\R);
+  \skeleton{0}
+  \node[enode] (eR) at (1.95,0.55) {};
+  \draw[black!45] (eR) -- (45:\R);
+  \node[xnode] (X) at (0,0) {$X$};
+  \draw[leak,very thick] (X.east) ++(0,0.12) -- (eR);
+  \draw[leakfade,very thick,dashed] (X.south west) to[out=200,in=15] (eL);
+  \node[anchor=base] at (0,-2.5) {\textbf{b}\ \ tightening:\ $\Delta\to\Delta_{\mathrm{res}}>0$};
+  \node[anchor=base,black!70] at (0,-2.95) {$\dot W=\eta\,\Sigma_{YX\mid B}$};
+\end{scope}
+% ===================== (c) redrawing: boundary absorbs the exterior endpoint
+\begin{scope}[xshift=11.2cm]
+  \draw[black!20,dashed] (0,0) circle (\R);
+  \draw[newbnd] (0.45,0) ellipse (1.55 and 1.1);
+  \skeleton{0}
+  \node[bnode,minimum size=7pt] (eR) at (1.95,0.55) {};
+  \draw[black!45] (eR) -- (45:\R);
+  \node[xnode] (X) at (0,0) {$X$};
+  \draw[through,very thick] (X.east) ++(0,0.12) -- (eR);
+  \node[anchor=base] at (0,-2.5) {\textbf{c}\ \ redrawing $\omega\to\omega'$:\ $\Delta\to0$};
+\end{scope}
+% ===================== legend (two rows)
+\begin{scope}[yshift=-3.55cm,xshift=-1.2cm]
+  \node[enode] at (0,0) {}; \node[anchor=west] at (0.2,0) {exterior};
+  \node[bnode] at (3.6,0) {}; \node[anchor=west] at (3.8,0) {boundary};
+  \node[circle,draw=intd,fill=intc,minimum size=8pt,inner sep=0pt] at (7.2,0) {}; \node[anchor=west] at (7.4,0) {interior};
+  \draw[oldbnd] (10.5,0) -- (11.1,0); \node[anchor=west] at (11.15,0) {boundary $\omega$};
+  \draw[leak,very thick,dashed] (-0.3,-0.5) -- (0.3,-0.5); \node[anchor=west] at (0.35,-0.5) {controllable leak};
+  \draw[leak,very thick] (3.3,-0.5) -- (3.9,-0.5); \node[anchor=west] at (3.95,-0.5) {fixed leak};
+  \draw[through,very thick] (6.9,-0.5) -- (7.5,-0.5); \node[anchor=west] at (7.55,-0.5) {through blanket};
+  \draw[newbnd] (10.5,-0.5) -- (11.1,-0.5); \node[anchor=west] at (11.15,-0.5) {redrawn boundary $\omega'$};
+\end{scope}
+% ===================== bottom: Delta(t)
+\begin{scope}[yshift=-7.2cm,xshift=-2.3cm]
+  \def\W{16.0}\def\H{2.2}
+  \def\tA{5.2}\def\tB{10.85}
+  \draw[-{Stealth[length=5pt]},black!60] (0,0) -- (\W,0) node[below left=1pt] {time $t$};
+  \draw[-{Stealth[length=5pt]},black!60] (0,0) -- (0,\H) node[above right=1pt] {gap $\Delta(t)$};
+  \draw[black!30,dashed] (\tA,0) -- (\tA,2.05);
+  \draw[black!30,dashed] (\tB,0) -- (\tB,2.05);
+  % exponential decay to plateau 0.52, drop at tB to 0.17, decay to 0.01
+  \draw[intd,thick,domain=0.1:\tB,samples=120] plot (\x,{0.52+1.48*exp(-(\x-0.1)/1.1)});
+  \draw[intd,thick] (\tB,{0.52+1.48*exp(-(\tB-0.1)/1.1)}) -- (\tB,0.19);
+  \draw[intd,thick,domain=\tB:15.8,samples=80] plot (\x,{0.015+0.175*exp(-(\x-\tB)/0.9)});
+  \node at (2.7,1.85) {tightening};
+  \node at (8.0,0.92) {residual gap $\Delta_{\mathrm{res}}$};
+  \node at (13.4,0.92) {redraw, then tighten again};
+\end{scope}
+\end{tikzpicture}
+\end{document}

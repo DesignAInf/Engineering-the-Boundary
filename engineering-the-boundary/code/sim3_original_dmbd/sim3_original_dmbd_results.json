@@ -1,0 +1,3999 @@
+{
+ "protocol": {
+  "code": "bayesianempirimancer/pyDMBD, models/DynamicMarkovBlanketDiscovery.py, unmodified",
+  "role_dims": [
+   4,
+   4,
+   4
+  ],
+  "hidden_dims": [
+   2,
+   2,
+   2
+  ],
+  "regression_dim": -1,
+  "control_dim": 0,
+  "lr": 0.5,
+  "epochs": 50,
+  "selection": "largest final ELBO over available restarts",
+  "data": "sim3_inversion.gen, T=2000, standardised per element"
+ },
+ "datasets": {
+  "none_s0": {
+   "shield": [],
+   "seed": 0,
+   "n_restarts": 5,
+   "elbo": -55707.0625,
+   "elbos": [
+    -60786.7109375,
+    -60642.90625,
+    -58696.46875,
+    -56343.484375,
+    -55707.0625
+   ],
+   "restart": 4,
+   "true_gap": 0.40262792663413016,
+   "acc_sz": 0.5555555555555556,
+   "acc_perm": 0.5555555555555556,
+   "ari": 0.0,
+   "labels": "zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz",
+   "leak_labels": "zzzz",
+   "n_label": [
+    0,
+    0,
+    36
+   ],
+   "dominant_time": 0.7438472222222221,
+   "breach": 1.083508477036124,
+   "breach_leakers": [
+    1.6742664366020676e-08,
+    3.5784149421402844e-08,
+    1.6474581698844304e-09,
+    3.2128880667059434e-08
+   ],
+   "breach_max_other": 0.32704534713156486,
+   "breach_median_other": 0.00040507220974483893,
+   "acc_sz_all_restarts": [
+    0.5555555555555556,
+    0.5555555555555556,
+    0.5555555555555556,
+    0.3888888888888889,
+    0.5555555555555556
+   ],
+   "recruit": {
+    "3": {
+     "acc_sz": 0.5277777777777778,
+     "acc_perm": 0.5277777777777778,
+     "ari": 0.0,
+     "labels": "zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz",
+     "leak_labels": "zzzz",
+     "n_label": [
+      0,
+      0,
+      36
+     ],
+     "dominant_time": 0.7438472222222221,
+     "breach": 1.1233507732962276,
+     "breach_leakers": [
+      1.6742664366020676e-08,
+      3.5784149421402844e-08,
+      1.6474581698844304e-09,
+      0.03984232838898416
+     ],
+     "breach_max_other": 0.32704534713156486,
+     "breach_median_other": 0.00040507220974483893,
+     "true_gap": 0.32269622437850387
+    },
+    "23": {
+     "acc_sz": 0.5,
+     "acc_perm": 0.5,
+     "ari": 0.0,
+     "labels": "zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz",
+     "leak_labels": "zzzz",
+     "n_label": [
+      0,
+      0,
+      36
+     ],
+     "dominant_time": 0.7438472222222221,
+     "breach": 1.252337283340688,
+     "breach_leakers": [
+      1.6742664366020676e-08,
+      3.5784149421402844e-08,
+      0.12898651169191866,
+      0.03984232838898416
+     ],
+     "breach_max_other": 0.32704534713156486,
+     "breach_median_other": 0.00040507220974483893,
+     "true_gap": 0.1872959514328052
+    },
+    "123": {
+     "acc_sz": 0.4722222222222222,
+     "acc_perm": 0.4722222222222222,
+     "ari": 0.0,
+     "labels": "zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz",
+     "leak_labels": "zzzz",
+     "n_label": [
+      0,
+      0,
+      36
+     ],
+     "dominant_time": 0.7438472222222221,
+     "breach": 1.3086888538374906,
+     "breach_leakers": [
+      1.6742664366020676e-08,
+      0.05635160628095193,
+      0.12898651169191866,
+      0.03984232838898416
+     ],
+     "breach_max_other": 0.32704534713156486,
+     "breach_median_other": 0.00040507220974483893,
+     "true_gap": 0.15802102700352272
+    },
+    "0123": {
+     "acc_sz": 0.4444444444444444,
+     "acc_perm": 0.4444444444444444,
+     "ari": 0.0,
+     "labels": "zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz",
+     "leak_labels": "zzzz",
+     "n_label": [
+      0,
+      0,
+      36
+     ],
+     "dominant_time": 0.7438472222222221,
+     "breach": 1.3859384994784205,
+     "breach_leakers": [
+      0.07724966238359432,
+      0.05635160628095193,
+      0.12898651169191866,
+      0.03984232838898416
+     ],
+     "breach_max_other": 0.32704534713156486,
+     "breach_median_other": 0.00040507220974483893,
+     "true_gap": 0.13004555257261785
+    }
+   }
+  },
+  "none_s1": {
+   "shield": [],
+   "seed": 1,
+   "n_restarts": 1,
+   "elbo": -61595.015625,
+   "elbos": [
+    -61595.015625
+   ],
+   "restart": 0,
+   "true_gap": 0.40262792663413016,
+   "acc_sz": 0.5277777777777778,
+   "acc_perm": 0.5277777777777778,
+   "ari": -0.02834366696191325,
+   "labels": "ssssssssssssssssbsssssssssssssssssss",
+   "leak_labels": "ssss",
+   "n_label": [
+    35,
+    1,
+    0
+   ],
+   "dominant_time": 0.6226527777777778,
+   "breach": 1.2713666882522259,
+   "breach_leakers": [
+    3.7424149712528276e-06,
+    1.9690830783680724e-06,
+    5.371208242621606e-07,
+    4.098106324512685e-06
+   ],
+   "breach_max_other": 0.2848897707220055,
+   "breach_median_other": 5.4483760994261665e-05,
+   "acc_sz_all_restarts": [
+    0.5277777777777778
+   ],
+   "recruit": {
+    "3": {
+     "acc_sz": 0.5,
+     "acc_perm": 0.5,
+     "ari": -0.025611510791366972,
+     "labels": "ssssssssssssssssbsssssssssssssssssss",
+     "leak_labels": "ssss",
+     "n_label": [
+      35,
+      1,
+      0
+     ],
+     "dominant_time": 0.6226527777777778,
+     "breach": 1.311565083663325,
+     "breach_leakers": [
+      3.7424149712528276e-06,
+      1.9690830783680724e-06,
+      5.371208242621606e-07,
+      0.040202493517423665
+     ],
+     "breach_max_other": 0.2848897707220055,
+     "breach_median_other": 5.4483760994261665e-05,
+     "true_gap": 0.32269622437850387
+    },
+    "23": {
+     "acc_sz": 0.4722222222222222,
+     "acc_perm": 0.4722222222222222,
+     "ari": -0.022554271215111426,
+     "labels": "ssssssssssssssssbsssssssssssssssssss",
+     "leak_labels": "ssss",
+     "n_label": [
+      35,
+      1,
+      0
+     ],
+     "dominant_time": 0.6226527777777778,
+     "breach": 1.3799181462763066,
+     "breach_leakers": [
+      3.7424149712528276e-06,
+      1.9690830783680724e-06,
+      0.06835359973380584,
+      0.040202493517423665
+     ],
+     "breach_max_other": 0.2848897707220055,
+     "breach_median_other": 5.4483760994261665e-05,
+     "true_gap": 0.1872959514328052
+    },
+    "123": {
+     "acc_sz": 0.4444444444444444,
+     "acc_perm": 0.4444444444444444,
+     "ari": -0.01915070774354709,
+     "labels": "ssssssssssssssssbsssssssssssssssssss",
+     "leak_labels": "ssss",
+     "n_label": [
+      35,
+      1,
+      0
+     ],
+     "dominant_time": 0.6226527777777778,
+     "breach": 1.403547128400024,
+     "breach_leakers": [
+      3.7424149712528276e-06,
+      0.023630951206795814,
+      0.06835359973380584,
+      0.040202493517423665
+     ],
+     "breach_max_other": 0.2848897707220055,
+     "breach_median_other": 5.4483760994261665e-05,
+     "true_gap": 0.15802102700352272
+    },
+    "0123": {
+     "acc_sz": 0.4166666666666667,
+     "acc_perm": 0.4166666666666667,
+     "ari": -0.015371946198188323,
+     "labels": "ssssssssssssssssbsssssssssssssssssss",
+     "leak_labels": "ssss",
+     "n_label": [
+      35,
+      1,
+      0
+     ],
+     "dominant_time": 0.6226527777777778,
+     "breach": 1.4733792623973425,
+     "breach_leakers": [
+      0.06983587641228972,
+      0.023630951206795814,
+      0.06835359973380584,
+      0.040202493517423665
+     ],
+     "breach_max_other": 0.2848897707220055,
+     "breach_median_other": 5.4483760994261665e-05,
+     "true_gap": 0.13004555257261785
+    }
+   }
+  },
+  "none_s2": {
+   "shield": [],
+   "seed": 2,
+   "n_restarts": 1,
+   "elbo": -62605.875,
+   "elbos": [
+    -62605.875
+   ],
+   "restart": 0,
+   "true_gap": 0.40262792663413016,
+   "acc_sz": 0.3888888888888889,
+   "acc_perm": 0.4444444444444444,
+   "ari": -0.03471098690983969,
+   "labels": "ssssbbssbbsbssbsbsssssbsssssbsbsbsss",
+   "leak_labels": "ssss",
+   "n_label": [
+    25,
+    11,
+    0
+   ],
+   "dominant_time": 0.5330416666666667,
+   "breach": 0.8638828444724074,
+   "breach_leakers": [
+    0.0004344653071881588,
+    0.002751548571942264,
+    0.00902835467732932,
+    3.315947144644227e-05
+   ],
+   "breach_max_other": 0.10860508086217102,
+   "breach_median_other": 0.00439168006774604,
+   "acc_sz_all_restarts": [
+    0.3888888888888889
+   ],
+   "recruit": {
+    "3": {
+     "acc_sz": 0.3611111111111111,
+     "acc_perm": 0.4166666666666667,
+     "ari": -0.027190627288259637,
+     "labels": "ssssbbssbbsbssbsbsssssbsssssbsbsbsss",
+     "leak_labels": "ssss",
+     "n_label": [
+      25,
+      11,
+      0
+     ],
+     "dominant_time": 0.5330416666666667,
+     "breach": 0.8706767151899262,
+     "breach_leakers": [
+      0.0004344653071881588,
+      0.002751548571942264,
+      0.00902835467732932,
+      0.006827030188965244
+     ],
+     "breach_max_other": 0.10860508086217102,
+     "breach_median_other": 0.00439168006774604,
+     "true_gap": 0.32269622437850387
+    },
+    "23": {
+     "acc_sz": 0.3333333333333333,
+     "acc_perm": 0.4444444444444444,
+     "ari": -0.014398988179209066,
+     "labels": "ssssbbssbbsbssbsbsssssbsssssbsbsbsss",
+     "leak_labels": "ssss",
+     "n_label": [
+      25,
+      11,
+      0
+     ],
+     "dominant_time": 0.5330416666666667,
+     "breach": 0.8619015961035916,
+     "breach_leakers": [
+      0.0004344653071881588,
+      0.002751548571942264,
+      0.00025323559099477144,
+      0.006827030188965244
+     ],
+     "breach_max_other": 0.10860508086217102,
+     "breach_median_other": 0.00439168006774604,
+     "true_gap": 0.1872959514328052
+    },
+    "123": {
+     "acc_sz": 0.3055555555555556,
+     "acc_perm": 0.4722222222222222,
+     "ari": 0.0036384805705137946,
+     "labels": "ssssbbssbbsbssbsbsssssbsssssbsbsbsss",
+     "leak_labels": "ssss",
+     "n_label": [
+      25,
+      11,
+      0
+     ],
+     "dominant_time": 0.5330416666666667,
+     "breach": 0.8593142594586394,
+     "breach_leakers": [
+      0.0004344653071881588,
+      0.00016421192699000997,
+      0.00025323559099477144,
+      0.006827030188965244
+     ],
+     "breach_max_other": 0.10860508086217102,
+     "breach_median_other": 0.00439168006774604,
+     "true_gap": 0.15802102700352272
+    },
+    "0123": {
+     "acc_sz": 0.2777777777777778,
+     "acc_perm": 0.5,
+     "ari": 0.026921028422021046,
+     "labels": "ssssbbssbbsbssbsbsssssbsssssbsbsbsss",
+     "leak_labels": "ssss",
+     "n_label": [
+      25,
+      11,
+      0
+     ],
+     "dominant_time": 0.5330416666666667,
+     "breach": 0.8761403454108052,
+     "breach_leakers": [
+      0.017260551259353996,
+      0.00016421192699000997,
+      0.00025323559099477144,
+      0.006827030188965244
+     ],
+     "breach_max_other": 0.10860508086217102,
+     "breach_median_other": 0.00439168006774604,
+     "true_gap": 0.13004555257261785
+    }
+   }
+  },
+  "0_s0": {
+   "shield": [
+    0
+   ],
+   "seed": 0,
+   "n_restarts": 1,
+   "elbo": -60688.859375,
+   "elbos": [
+    -60688.859375
+   ],
+   "restart": 0,
+   "true_gap": 0.4052502815833776,
+   "acc_sz": 0.3888888888888889,
+   "acc_perm": 0.4444444444444444,
+   "ari": -0.03471098690983969,
+   "labels": "ssssbbssbbsbssbsbsssssbsssssbsbsbsss",
+   "leak_labels": "ssss",
+   "n_label": [
+    25,
+    11,
+    0
+   ],
+   "dominant_time": 0.5360416666666665,
+   "breach": 0.741318466533522,
+   "breach_leakers": [
+    0.00017940696639495712,
+    0.003082324426191274,
+    0.01848829029596044,
+    0.002004906766669201
+   ],
+   "breach_max_other": 0.0958417925745696,
+   "breach_median_other": 0.01062136895562138,
+   "acc_sz_all_restarts": [
+    0.3888888888888889
+   ]
+  },
+  "0_s1": {
+   "shield": [
+    0
+   ],
+   "seed": 1,
+   "n_restarts": 1,
+   "elbo": -58495.5390625,
+   "elbos": [
+    -58495.5390625
+   ],
+   "restart": 0,
+   "true_gap": 0.4052502815833776,
+   "acc_sz": 0.3888888888888889,
+   "acc_perm": 0.4166666666666667,
+   "ari": -0.05183459522422834,
+   "labels": "ssssbbssbbsbsssbbsssssbsssssbsbsssss",
+   "leak_labels": "ssss",
+   "n_label": [
+    26,
+    10,
+    0
+   ],
+   "dominant_time": 0.5407222222222222,
+   "breach": 0.7569975546201937,
+   "breach_leakers": [
+    0.004569158637031556,
+    9.638481538143395e-05,
+    0.011677679073644809,
+    0.005900652412425211
+   ],
+   "breach_max_other": 0.09734163711360422,
+   "breach_median_other": 0.009502812403587857,
+   "acc_sz_all_restarts": [
+    0.3888888888888889
+   ]
+  },
+  "0_s2": {
+   "shield": [
+    0
+   ],
+   "seed": 2,
+   "n_restarts": 1,
+   "elbo": -62463.1484375,
+   "elbos": [
+    -62463.1484375
+   ],
+   "restart": 0,
+   "true_gap": 0.4052502815833776,
+   "acc_sz": 0.3888888888888889,
+   "acc_perm": 0.4444444444444444,
+   "ari": -0.03471098690983969,
+   "labels": "ssssbbssbbsbssbsbsssssbsssssbsbsbsss",
+   "leak_labels": "ssss",
+   "n_label": [
+    25,
+    11,
+    0
+   ],
+   "dominant_time": 0.5343194444444443,
+   "breach": 0.868920781373882,
+   "breach_leakers": [
+    0.0007881125764654939,
+    0.0027774523249655125,
+    0.009743787067055587,
+    4.449049041443942e-05
+   ],
+   "breach_max_other": 0.10822159979324142,
+   "breach_median_other": 0.004500719102249362,
+   "acc_sz_all_restarts": [
+    0.3888888888888889
+   ]
+  },
+  "01_s0": {
+   "shield": [
+    0,
+    1
+   ],
+   "seed": 0,
+   "n_restarts": 1,
+   "elbo": -60743.7265625,
+   "elbos": [
+    -60743.7265625
+   ],
+   "restart": 0,
+   "true_gap": 0.3942405073143167,
+   "acc_sz": 0.3888888888888889,
+   "acc_perm": 0.4444444444444444,
+   "ari": -0.03471098690983969,
+   "labels": "ssssbbssbbsbssbsbsssssbsssssbsbsbsss",
+   "leak_labels": "ssss",
+   "n_label": [
+    25,
+    11,
+    0
+   ],
+   "dominant_time": 0.5358611111111111,
+   "breach": 0.7428591536093183,
+   "breach_leakers": [
+    0.0002197546086046831,
+    0.0030894054365142587,
+    0.019406082629660926,
+    0.00210958513679671
+   ],
+   "breach_max_other": 0.0940536047153353,
+   "breach_median_other": 0.010484245311994433,
+   "acc_sz_all_restarts": [
+    0.3888888888888889
+   ]
+  },
+  "01_s1": {
+   "shield": [
+    0,
+    1
+   ],
+   "seed": 1,
+   "n_restarts": 1,
+   "elbo": -58781.171875,
+   "elbos": [
+    -58781.171875
+   ],
+   "restart": 0,
+   "true_gap": 0.3942405073143167,
+   "acc_sz": 0.3888888888888889,
+   "acc_perm": 0.4166666666666667,
+   "ari": -0.05183459522422834,
+   "labels": "ssssbbssbbsbsssbbsssssbsssssbsbsssss",
+   "leak_labels": "ssss",
+   "n_label": [
+    26,
+    10,
+    0
+   ],
+   "dominant_time": 0.53775,
+   "breach": 0.755758797270337,
+   "breach_leakers": [
+    0.004841411707841692,
+    0.00020638645832615765,
+    0.012162032533526101,
+    0.006144075519931125
+   ],
+   "breach_max_other": 0.0952401195578596,
+   "breach_median_other": 0.010080325423365677,
+   "acc_sz_all_restarts": [
+    0.3888888888888889
+   ]
+  },
+  "01_s2": {
+   "shield": [
+    0,
+    1
+   ],
+   "seed": 2,
+   "n_restarts": 1,
+   "elbo": -62502.9921875,
+   "elbos": [
+    -62502.9921875
+   ],
+   "restart": 0,
+   "true_gap": 0.3942405073143167,
+   "acc_sz": 0.3888888888888889,
+   "acc_perm": 0.4444444444444444,
+   "ari": -0.03471098690983969,
+   "labels": "ssssbbssbbsbssbsbsssssbsssssbsbsbsss",
+   "leak_labels": "ssss",
+   "n_label": [
+    25,
+    11,
+    0
+   ],
+   "dominant_time": 0.5335138888888888,
+   "breach": 0.8702002474770882,
+   "breach_leakers": [
+    0.0007422508642709325,
+    0.002480411978629249,
+    0.01021009160230757,
+    5.6445075992117566e-05
+   ],
+   "breach_max_other": 0.10749197303719682,
+   "breach_median_other": 0.004397646977923442,
+   "acc_sz_all_restarts": [
+    0.3888888888888889
+   ]
+  },
+  "012_s0": {
+   "shield": [
+    0,
+    1,
+    2
+   ],
+   "seed": 0,
+   "n_restarts": 1,
+   "elbo": -60875.109375,
+   "elbos": [
+    -60875.109375
+   ],
+   "restart": 0,
+   "true_gap": 0.12776761667749703,
+   "acc_sz": 0.3611111111111111,
+   "acc_perm": 0.4166666666666667,
+   "ari": -0.04706574496249449,
+   "labels": "ssssbbssbbsbssbbbsssssbsssssbsbsssss",
+   "leak_labels": "ssss",
+   "n_label": [
+    25,
+    11,
+    0
+   ],
+   "dominant_time": 0.5415694444444443,
+   "breach": 0.7791342590834927,
+   "breach_leakers": [
+    0.001060914548736136,
+    0.0009214812308169229,
+    0.00913748543809989,
+    0.0038591527578886176
+   ],
+   "breach_max_other": 0.10956972659944664,
+   "breach_median_other": 0.0077706290535864975,
+   "acc_sz_all_restarts": [
+    0.3611111111111111
+   ]
+  },
+  "012_s1": {
+   "shield": [
+    0,
+    1,
+    2
+   ],
+   "seed": 1,
+   "n_restarts": 1,
+   "elbo": -58701.26171875,
+   "elbos": [
+    -58701.26171875
+   ],
+   "restart": 0,
+   "true_gap": 0.12776761667749703,
+   "acc_sz": 0.3888888888888889,
+   "acc_perm": 0.4166666666666667,
+   "ari": -0.05183459522422834,
+   "labels": "ssssbbssbbsbsssbbsssssbsssssbsbsssss",
+   "leak_labels": "ssss",
+   "n_label": [
+    26,
+    10,
+    0
+   ],
+   "dominant_time": 0.5601250000000001,
+   "breach": 0.8633020698223548,
+   "breach_leakers": [
+    0.0075345599769296445,
+    0.0001932594413143196,
+    0.017581643232235544,
+    0.009780362852593205
+   ],
+   "breach_max_other": 0.10452267258117942,
+   "breach_median_other": 0.013613712533189215,
+   "acc_sz_all_restarts": [
+    0.3888888888888889
+   ]
+  },
+  "012_s2": {
+   "shield": [
+    0,
+    1,
+    2
+   ],
+   "seed": 2,
+   "n_restarts": 1,
+   "elbo": -61370.921875,
+   "elbos": [
+    -61370.921875
+   ],
+   "restart": 0,
+   "true_gap": 0.12776761667749703,
+   "acc_sz": 0.4166666666666667,
+   "acc_perm": 0.4444444444444444,
+   "ari": -0.049062796924937466,
+   "labels": "ssssbbssbbsbssssbsssssbsssssbsbsssss",
+   "leak_labels": "ssss",
+   "n_label": [
+    27,
+    9,
+    0
+   ],
+   "dominant_time": 0.5580694444444445,
+   "breach": 0.9188913832888215,
+   "breach_leakers": [
+    0.0006090337751167851,
+    0.0038017155108447387,
+    0.002147097654351837,
+    5.103054610855473e-05
+   ],
+   "breach_max_other": 0.10797626575037556,
+   "breach_median_other": 0.006923797812666055,
+   "acc_sz_all_restarts": [
+    0.4166666666666667
+   ]
+  },
+  "0123_s0": {
+   "shield": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "seed": 0,
+   "n_restarts": 5,
+   "elbo": -57220.9921875,
+   "elbos": [
+    -61163.6171875,
+    -59295.0390625,
+    -59240.3984375,
+    -58804.62890625,
+    -57220.9921875
+   ],
+   "restart": 3,
+   "true_gap": 0.040297464050464527,
+   "acc_sz": 0.5555555555555556,
+   "acc_perm": 0.5555555555555556,
+   "ari": 0.0,
+   "labels": "ssssssssssssssssssssssssssssssssssss",
+   "leak_labels": "ssss",
+   "n_label": [
+    36,
+    0,
+    0
+   ],
+   "dominant_time": 0.6573194444444445,
+   "breach": 1.2260545615533838,
+   "breach_leakers": [
+    2.1764954372116563e-07,
+    1.15986590554229e-07,
+    2.614053062899302e-08,
+    2.0185055604748925e-07
+   ],
+   "breach_max_other": 0.30611029507933907,
+   "breach_median_other": 7.64455160640054e-06,
+   "acc_sz_all_restarts": [
+    0.5555555555555556,
+    0.3611111111111111,
+    0.3888888888888889,
+    0.5555555555555556,
+    0.3888888888888889
+   ]
+  },
+  "0123_s1": {
+   "shield": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "seed": 1,
+   "n_restarts": 1,
+   "elbo": -58810.11328125,
+   "elbos": [
+    -58810.11328125
+   ],
+   "restart": 0,
+   "true_gap": 0.040297464050464527,
+   "acc_sz": 0.3888888888888889,
+   "acc_perm": 0.4166666666666667,
+   "ari": -0.05183459522422834,
+   "labels": "ssssbbssbbsbsssbbsssssbsssssbsbsssss",
+   "leak_labels": "ssss",
+   "n_label": [
+    26,
+    10,
+    0
+   ],
+   "dominant_time": 0.5584722222222224,
+   "breach": 0.8886373013078979,
+   "breach_leakers": [
+    0.008461567896928424,
+    0.00015699041823147297,
+    0.018533027348170528,
+    0.007557011577487893
+   ],
+   "breach_max_other": 0.10844680229539616,
+   "breach_median_other": 0.014041854955847533,
+   "acc_sz_all_restarts": [
+    0.3888888888888889
+   ]
+  },
+  "0123_s2": {
+   "shield": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "seed": 2,
+   "n_restarts": 1,
+   "elbo": -60984.2890625,
+   "elbos": [
+    -60984.2890625
+   ],
+   "restart": 0,
+   "true_gap": 0.040297464050464527,
+   "acc_sz": 0.4166666666666667,
+   "acc_perm": 0.4444444444444444,
+   "ari": -0.049062796924937466,
+   "labels": "ssssbbssbbsbssssbsssssbsssssbsbsssss",
+   "leak_labels": "ssss",
+   "n_label": [
+    27,
+    9,
+    0
+   ],
+   "dominant_time": 0.5649583333333335,
+   "breach": 0.9284313935786381,
+   "breach_leakers": [
+    0.0004777217983940041,
+    0.004033471548768208,
+    0.0027694293382958257,
+    0.00020889818034719454
+   ],
+   "breach_max_other": 0.11111466805164305,
+   "breach_median_other": 0.007852363212180857,
+   "acc_sz_all_restarts": [
+    0.4166666666666667
+   ]
+  },
+  "013_s0": {
+   "shield": [
+    0,
+    1,
+    3
+   ],
+   "seed": 0,
+   "n_restarts": 1,
+   "elbo": -60370.8046875,
+   "elbos": [
+    -60370.8046875
+   ],
+   "restart": 0,
+   "true_gap": 0.32745230082876553,
+   "acc_sz": 0.3611111111111111,
+   "acc_perm": 0.4166666666666667,
+   "ari": -0.034544159544159556,
+   "labels": "ssssbbssbbsbssbbbsssssbsssssbsbsbsss",
+   "leak_labels": "ssss",
+   "n_label": [
+    24,
+    12,
+    0
+   ],
+   "dominant_time": 0.5408055555555555,
+   "breach": 0.7473833020980252,
+   "breach_leakers": [
+    0.0004984362694462341,
+    0.0026751506564717253,
+    0.019983921610897903,
+    0.0009958913050907015
+   ],
+   "breach_max_other": 0.09709551279224105,
+   "breach_median_other": 0.01077782202908617,
+   "acc_sz_all_restarts": [
+    0.3611111111111111
+   ]
+  },
+  "013_s1": {
+   "shield": [
+    0,
+    1,
+    3
+   ],
+   "seed": 1,
+   "n_restarts": 1,
+   "elbo": -58846.5703125,
+   "elbos": [
+    -58846.5703125
+   ],
+   "restart": 0,
+   "true_gap": 0.32745230082876553,
+   "acc_sz": 0.3888888888888889,
+   "acc_perm": 0.4166666666666667,
+   "ari": -0.05183459522422834,
+   "labels": "ssssbbssbbsbsssbbsssssbsssssbsbsssss",
+   "leak_labels": "ssss",
+   "n_label": [
+    26,
+    10,
+    0
+   ],
+   "dominant_time": 0.5387638888888889,
+   "breach": 0.7921915247518507,
+   "breach_leakers": [
+    0.006180437920718207,
+    0.00023275512115694674,
+    0.014625001394936277,
+    0.005463970920877248
+   ],
+   "breach_max_other": 0.10065976264576437,
+   "breach_median_other": 0.011301012074534822,
+   "acc_sz_all_restarts": [
+    0.3888888888888889
+   ]
+  },
+  "013_s2": {
+   "shield": [
+    0,
+    1,
+    3
+   ],
+   "seed": 2,
+   "n_restarts": 1,
+   "elbo": -61918.8671875,
+   "elbos": [
+    -61918.8671875
+   ],
+   "restart": 0,
+   "true_gap": 0.32745230082876553,
+   "acc_sz": 0.3888888888888889,
+   "acc_perm": 0.4444444444444444,
+   "ari": -0.03471098690983969,
+   "labels": "ssssbbssbbsbssbsbsssssbsssssbsbsbsss",
+   "leak_labels": "ssss",
+   "n_label": [
+    25,
+    11,
+    0
+   ],
+   "dominant_time": 0.5414861111111111,
+   "breach": 0.8861436008804449,
+   "breach_leakers": [
+    0.0005058917885287784,
+    0.0027853339197370097,
+    0.011866237379342337,
+    0.00015996638588577916
+   ],
+   "breach_max_other": 0.1099056863637613,
+   "breach_median_other": 0.005533197550505964,
+   "acc_sz_all_restarts": [
+    0.3888888888888889
+   ]
+  },
+  "02_s0": {
+   "shield": [
+    0,
+    2
+   ],
+   "seed": 0,
+   "n_restarts": 1,
+   "elbo": -60878.3359375,
+   "elbos": [
+    -60878.3359375
+   ],
+   "restart": 0,
+   "true_gap": 0.14432437157161893,
+   "acc_sz": 0.3611111111111111,
+   "acc_perm": 0.4166666666666667,
+   "ari": -0.04706574496249449,
+   "labels": "ssssbbssbbsbssbbbsssssbsssssbsbsssss",
+   "leak_labels": "ssss",
+   "n_label": [
+    25,
+    11,
+    0
+   ],
+   "dominant_time": 0.5411666666666668,
+   "breach": 0.7768551262025005,
+   "breach_leakers": [
+    0.0010430143743098697,
+    0.0009029663368462781,
+    0.009204653901078608,
+    0.0038406699223019203
+   ],
+   "breach_max_other": 0.11105801915497082,
+   "breach_median_other": 0.007340034914257498,
+   "acc_sz_all_restarts": [
+    0.3611111111111111
+   ]
+  },
+  "02_s1": {
+   "shield": [
+    0,
+    2
+   ],
+   "seed": 1,
+   "n_restarts": 1,
+   "elbo": -58552.9921875,
+   "elbos": [
+    -58552.9921875
+   ],
+   "restart": 0,
+   "true_gap": 0.14432437157161893,
+   "acc_sz": 0.3888888888888889,
+   "acc_perm": 0.4166666666666667,
+   "ari": -0.05183459522422834,
+   "labels": "ssssbbssbbsbsssbbsssssbsssssbsbsssss",
+   "leak_labels": "ssss",
+   "n_label": [
+    26,
+    10,
+    0
+   ],
+   "dominant_time": 0.5625972222222223,
+   "breach": 0.8710200309465645,
+   "breach_leakers": [
+    0.007552286896454818,
+    0.00018939149878960393,
+    0.01806754970103608,
+    0.009808597070836811
+   ],
+   "breach_max_other": 0.10567681442367771,
+   "breach_median_other": 0.013574760332429991,
+   "acc_sz_all_restarts": [
+    0.3888888888888889
+   ]
+  },
+  "02_s2": {
+   "shield": [
+    0,
+    2
+   ],
+   "seed": 2,
+   "n_restarts": 1,
+   "elbo": -61357.265625,
+   "elbos": [
+    -61357.265625
+   ],
+   "restart": 0,
+   "true_gap": 0.14432437157161893,
+   "acc_sz": 0.4166666666666667,
+   "acc_perm": 0.4444444444444444,
+   "ari": -0.049062796924937466,
+   "labels": "ssssbbssbbsbssssbsssssbsssssbsbsssss",
+   "leak_labels": "ssss",
+   "n_label": [
+    27,
+    9,
+    0
+   ],
+   "dominant_time": 0.5577916666666667,
+   "breach": 0.9153393541290644,
+   "breach_leakers": [
+    0.0006599952888322047,
+    0.004335347374972098,
+    0.00200977467369845,
+    3.753246627802298e-05
+   ],
+   "breach_max_other": 0.10723911141218156,
+   "breach_median_other": 0.006837788112941778,
+   "acc_sz_all_restarts": [
+    0.4166666666666667
+   ]
+  },
+  "023_s0": {
+   "shield": [
+    0,
+    2,
+    3
+   ],
+   "seed": 0,
+   "n_restarts": 1,
+   "elbo": -59272.765625,
+   "elbos": [
+    -59272.765625
+   ],
+   "restart": 0,
+   "true_gap": 0.06167451330792595,
+   "acc_sz": 0.3611111111111111,
+   "acc_perm": 0.4166666666666667,
+   "ari": -0.04706574496249449,
+   "labels": "ssssbbssbbsbssbbbsssssbsssssbsbsssss",
+   "leak_labels": "ssss",
+   "n_label": [
+    25,
+    11,
+    0
+   ],
+   "dominant_time": 0.5550277777777779,
+   "breach": 0.8069940863562775,
+   "breach_leakers": [
+    0.000993658425627153,
+    9.243043141760054e-05,
+    0.00528150724825327,
+    0.001781270485292863
+   ],
+   "breach_max_other": 0.12442014323865402,
+   "breach_median_other": 0.0061386014492953445,
+   "acc_sz_all_restarts": [
+    0.3611111111111111
+   ]
+  },
+  "023_s1": {
+   "shield": [
+    0,
+    2,
+    3
+   ],
+   "seed": 1,
+   "n_restarts": 1,
+   "elbo": -58677.0546875,
+   "elbos": [
+    -58677.0546875
+   ],
+   "restart": 0,
+   "true_gap": 0.06167451330792595,
+   "acc_sz": 0.3888888888888889,
+   "acc_perm": 0.4166666666666667,
+   "ari": -0.05183459522422834,
+   "labels": "ssssbbssbbsbsssbbsssssbsssssbsbsssss",
+   "leak_labels": "ssss",
+   "n_label": [
+    26,
+    10,
+    0
+   ],
+   "dominant_time": 0.5601666666666668,
+   "breach": 0.898459465081582,
+   "breach_leakers": [
+    0.00801887384395883,
+    0.0002317313648452224,
+    0.019043817370137273,
+    0.007045553474558153
+   ],
+   "breach_max_other": 0.109903317361284,
+   "breach_median_other": 0.014114229711386317,
+   "acc_sz_all_restarts": [
+    0.3888888888888889
+   ]
+  },
+  "023_s2": {
+   "shield": [
+    0,
+    2,
+    3
+   ],
+   "seed": 2,
+   "n_restarts": 1,
+   "elbo": -60963.15625,
+   "elbos": [
+    -60963.15625
+   ],
+   "restart": 0,
+   "true_gap": 0.06167451330792595,
+   "acc_sz": 0.4166666666666667,
+   "acc_perm": 0.4444444444444444,
+   "ari": -0.049062796924937466,
+   "labels": "ssssbbssbbsbssssbsssssbsssssbsbsssss",
+   "leak_labels": "ssss",
+   "n_label": [
+    27,
+    9,
+    0
+   ],
+   "dominant_time": 0.5638749999999999,
+   "breach": 0.9239935417380152,
+   "breach_leakers": [
+    0.0005588812110792762,
+    0.004462968482380036,
+    0.002453659189516344,
+    0.00027165608206503045
+   ],
+   "breach_max_other": 0.11101207965834803,
+   "breach_median_other": 0.0075089109299443235,
+   "acc_sz_all_restarts": [
+    0.4166666666666667
+   ]
+  },
+  "03_s0": {
+   "shield": [
+    0,
+    3
+   ],
+   "seed": 0,
+   "n_restarts": 1,
+   "elbo": -60311.0625,
+   "elbos": [
+    -60311.0625
+   ],
+   "restart": 0,
+   "true_gap": 0.34570211005954654,
+   "acc_sz": 0.3888888888888889,
+   "acc_perm": 0.4444444444444444,
+   "ari": -0.03471098690983969,
+   "labels": "ssssbbssbbsbssbsbsssssbsssssbsbsbsss",
+   "leak_labels": "ssss",
+   "n_label": [
+    25,
+    11,
+    0
+   ],
+   "dominant_time": 0.5407777777777779,
+   "breach": 0.7461224226223486,
+   "breach_leakers": [
+    0.0004648157307620693,
+    0.002580236059634089,
+    0.0191515896097596,
+    0.0009500449441210979
+   ],
+   "breach_max_other": 0.09853536428688892,
+   "breach_median_other": 0.010913836570875302,
+   "acc_sz_all_restarts": [
+    0.3888888888888889
+   ]
+  },
+  "03_s1": {
+   "shield": [
+    0,
+    3
+   ],
+   "seed": 1,
+   "n_restarts": 1,
+   "elbo": -58575.3203125,
+   "elbos": [
+    -58575.3203125
+   ],
+   "restart": 0,
+   "true_gap": 0.34570211005954654,
+   "acc_sz": 0.3888888888888889,
+   "acc_perm": 0.4166666666666667,
+   "ari": -0.05183459522422834,
+   "labels": "ssssbbssbbsbsssbbsssssbsssssbsbsssss",
+   "leak_labels": "ssss",
+   "n_label": [
+    26,
+    10,
+    0
+   ],
+   "dominant_time": 0.5398888888888889,
+   "breach": 0.8137180145402354,
+   "breach_leakers": [
+    0.004493286427873944,
+    0.00025120359176034057,
+    0.013528199079262615,
+    0.003962698709924162
+   ],
+   "breach_max_other": 0.11059291037375729,
+   "breach_median_other": 0.010338601015496662,
+   "acc_sz_all_restarts": [
+    0.3888888888888889
+   ]
+  },
+  "03_s2": {
+   "shield": [
+    0,
+    3
+   ],
+   "seed": 2,
+   "n_restarts": 1,
+   "elbo": -61875.3671875,
+   "elbos": [
+    -61875.3671875
+   ],
+   "restart": 0,
+   "true_gap": 0.34570211005954654,
+   "acc_sz": 0.3888888888888889,
+   "acc_perm": 0.4444444444444444,
+   "ari": -0.03471098690983969,
+   "labels": "ssssbbssbbsbssbsbsssssbsssssbsbsbsss",
+   "leak_labels": "ssss",
+   "n_label": [
+    25,
+    11,
+    0
+   ],
+   "dominant_time": 0.5427083333333333,
+   "breach": 0.8857406641931502,
+   "breach_leakers": [
+    0.0005458718193942502,
+    0.003092953385542385,
+    0.011427200717444297,
+    0.00020064570844979812
+   ],
+   "breach_max_other": 0.11066177707578984,
+   "breach_median_other": 0.0055978571761730045,
+   "acc_sz_all_restarts": [
+    0.3888888888888889
+   ]
+  },
+  "1_s0": {
+   "shield": [
+    1
+   ],
+   "seed": 0,
+   "n_restarts": 1,
+   "elbo": -60689.9609375,
+   "elbos": [
+    -60689.9609375
+   ],
+   "restart": 0,
+   "true_gap": 0.3913906586381426,
+   "acc_sz": 0.3888888888888889,
+   "acc_perm": 0.4444444444444444,
+   "ari": -0.03471098690983969,
+   "labels": "ssssbbssbbsbssbsbsssssbsssssbsbsbsss",
+   "leak_labels": "ssss",
+   "n_label": [
+    25,
+    11,
+    0
+   ],
+   "dominant_time": 0.5354166666666667,
+   "breach": 0.7462359713415765,
+   "breach_leakers": [
+    0.00035681463522707624,
+    0.0037140665429220565,
+    0.019542960263881692,
+    0.0017093488784649669
+   ],
+   "breach_max_other": 0.09319199572077164,
+   "breach_median_other": 0.011012069440989314,
+   "acc_sz_all_restarts": [
+    0.3888888888888889
+   ]
+  },
+  "1_s1": {
+   "shield": [
+    1
+   ],
+   "seed": 1,
+   "n_restarts": 1,
+   "elbo": -58550.4921875,
+   "elbos": [
+    -58550.4921875
+   ],
+   "restart": 0,
+   "true_gap": 0.3913906586381426,
+   "acc_sz": 0.3888888888888889,
+   "acc_perm": 0.4166666666666667,
+   "ari": -0.05183459522422834,
+   "labels": "ssssbbssbbsbsssbbsssssbsssssbsbsssss",
+   "leak_labels": "ssss",
+   "n_label": [
+    26,
+    10,
+    0
+   ],
+   "dominant_time": 0.5402916666666666,
+   "breach": 0.7425624925395524,
+   "breach_leakers": [
+    0.005353006145540018,
+    0.00017799614671587527,
+    0.011675772345973057,
+    0.006133570631232432
+   ],
+   "breach_max_other": 0.0948747593340582,
+   "breach_median_other": 0.009651045490433052,
+   "acc_sz_all_restarts": [
+    0.3888888888888889
+   ]
+  },
+  "1_s2": {
+   "shield": [
+    1
+   ],
+   "seed": 2,
+   "n_restarts": 1,
+   "elbo": -62644.6640625,
+   "elbos": [
+    -62644.6640625
+   ],
+   "restart": 0,
+   "true_gap": 0.3913906586381426,
+   "acc_sz": 0.3888888888888889,
+   "acc_perm": 0.4444444444444444,
+   "ari": -0.03471098690983969,
+   "labels": "ssssbbssbbsbssbsbsssssbsssssbsbsbsss",
+   "leak_labels": "ssss",
+   "n_label": [
+    25,
+    11,
+    0
+   ],
+   "dominant_time": 0.5321805555555555,
+   "breach": 0.864790924526315,
+   "breach_leakers": [
+    0.00038157410193173646,
+    0.0025349163538808117,
+    0.009576881198515741,
+    4.037662623979088e-05
+   ],
+   "breach_max_other": 0.10764959536640473,
+   "breach_median_other": 0.004303010695175247,
+   "acc_sz_all_restarts": [
+    0.3888888888888889
+   ]
+  },
+  "12_s0": {
+   "shield": [
+    1,
+    2
+   ],
+   "seed": 0,
+   "n_restarts": 1,
+   "elbo": -60744.8984375,
+   "elbos": [
+    -60744.8984375
+   ],
+   "restart": 0,
+   "true_gap": 0.13098259133531442,
+   "acc_sz": 0.3611111111111111,
+   "acc_perm": 0.4166666666666667,
+   "ari": -0.034544159544159556,
+   "labels": "ssssbbssbbsbssbbbsssssbsssssbsbsbsss",
+   "leak_labels": "ssss",
+   "n_label": [
+    24,
+    12,
+    0
+   ],
+   "dominant_time": 0.5408750000000001,
+   "breach": 0.755136540681407,
+   "breach_leakers": [
+    0.0016294474729603436,
+    0.0012373678065225047,
+    0.01029749087342724,
+    0.0038306534600733855
+   ],
+   "breach_max_other": 0.10336722616512084,
+   "breach_median_other": 0.008143616770587392,
+   "acc_sz_all_restarts": [
+    0.3611111111111111
+   ]
+  },
+  "12_s1": {
+   "shield": [
+    1,
+    2
+   ],
+   "seed": 1,
+   "n_restarts": 1,
+   "elbo": -58591.3515625,
+   "elbos": [
+    -58591.3515625
+   ],
+   "restart": 0,
+   "true_gap": 0.13098259133531442,
+   "acc_sz": 0.3888888888888889,
+   "acc_perm": 0.4166666666666667,
+   "ari": -0.05183459522422834,
+   "labels": "ssssbbssbbsbsssbbsssssbsssssbsbsssss",
+   "leak_labels": "ssss",
+   "n_label": [
+    26,
+    10,
+    0
+   ],
+   "dominant_time": 0.5609861111111111,
+   "breach": 0.8549561866608895,
+   "breach_leakers": [
+    0.00862014282183976,
+    0.00018445593588212184,
+    0.017202233937378075,
+    0.0094534177989134
+   ],
+   "breach_max_other": 0.10417028454320998,
+   "breach_median_other": 0.013289905501519872,
+   "acc_sz_all_restarts": [
+    0.3888888888888889
+   ]
+  },
+  "12_s2": {
+   "shield": [
+    1,
+    2
+   ],
+   "seed": 2,
+   "n_restarts": 1,
+   "elbo": -61491.4296875,
+   "elbos": [
+    -61491.4296875
+   ],
+   "restart": 0,
+   "true_gap": 0.13098259133531442,
+   "acc_sz": 0.4166666666666667,
+   "acc_perm": 0.4444444444444444,
+   "ari": -0.049062796924937466,
+   "labels": "ssssbbssbbsbssssbsssssbsssssbsbsssss",
+   "leak_labels": "ssss",
+   "n_label": [
+    27,
+    9,
+    0
+   ],
+   "dominant_time": 0.5579861111111112,
+   "breach": 0.9173730006726517,
+   "breach_leakers": [
+    0.0001859907493673152,
+    0.004043900583330817,
+    0.0021778629284479045,
+    3.4819437852773305e-05
+   ],
+   "breach_max_other": 0.10722922625659326,
+   "breach_median_other": 0.007069921758607323,
+   "acc_sz_all_restarts": [
+    0.4166666666666667
+   ]
+  },
+  "123_s0": {
+   "shield": [
+    1,
+    2,
+    3
+   ],
+   "seed": 0,
+   "n_restarts": 1,
+   "elbo": -60326.609375,
+   "elbos": [
+    -60326.609375
+   ],
+   "restart": 0,
+   "true_gap": 0.04715941447572902,
+   "acc_sz": 0.3611111111111111,
+   "acc_perm": 0.4166666666666667,
+   "ari": -0.04706574496249449,
+   "labels": "ssssbbssbbsbssbbbsssssbsssssbsbsssss",
+   "leak_labels": "ssss",
+   "n_label": [
+    25,
+    11,
+    0
+   ],
+   "dominant_time": 0.5474027777777777,
+   "breach": 0.7971177130622229,
+   "breach_leakers": [
+    0.001376540184487185,
+    0.0008094638379660957,
+    0.008286322884166974,
+    0.0016073139510512924
+   ],
+   "breach_max_other": 0.11662090189121033,
+   "breach_median_other": 0.007089834237927084,
+   "acc_sz_all_restarts": [
+    0.3611111111111111
+   ]
+  },
+  "123_s1": {
+   "shield": [
+    1,
+    2,
+    3
+   ],
+   "seed": 1,
+   "n_restarts": 1,
+   "elbo": -58750.9609375,
+   "elbos": [
+    -58750.9609375
+   ],
+   "restart": 0,
+   "true_gap": 0.04715941447572902,
+   "acc_sz": 0.3888888888888889,
+   "acc_perm": 0.4166666666666667,
+   "ari": -0.05183459522422834,
+   "labels": "ssssbbssbbsbsssbbsssssbsssssbsbsssss",
+   "leak_labels": "ssss",
+   "n_label": [
+    26,
+    10,
+    0
+   ],
+   "dominant_time": 0.5597222222222222,
+   "breach": 0.8829493751828437,
+   "breach_leakers": [
+    0.009312540923294588,
+    0.0002173930386979439,
+    0.018433770310313458,
+    0.007054735319993455
+   ],
+   "breach_max_other": 0.10781493661665431,
+   "breach_median_other": 0.014010756638570099,
+   "acc_sz_all_restarts": [
+    0.3888888888888889
+   ]
+  },
+  "123_s2": {
+   "shield": [
+    1,
+    2,
+    3
+   ],
+   "seed": 2,
+   "n_restarts": 1,
+   "elbo": -61101.796875,
+   "elbos": [
+    -61101.796875
+   ],
+   "restart": 0,
+   "true_gap": 0.04715941447572902,
+   "acc_sz": 0.3888888888888889,
+   "acc_perm": 0.4166666666666667,
+   "ari": -0.05183459522422834,
+   "labels": "ssssbbssbbsbssbsbsssssbsssssbsbsssss",
+   "leak_labels": "ssss",
+   "n_label": [
+    26,
+    10,
+    0
+   ],
+   "dominant_time": 0.5641666666666667,
+   "breach": 0.9259509018517373,
+   "breach_leakers": [
+    0.0001577231324398909,
+    0.004281903641114138,
+    0.002641055450475438,
+    0.00026615545996833134
+   ],
+   "breach_max_other": 0.11076134461976195,
+   "breach_median_other": 0.007814943958034726,
+   "acc_sz_all_restarts": [
+    0.3888888888888889
+   ]
+  },
+  "13_s0": {
+   "shield": [
+    1,
+    3
+   ],
+   "seed": 0,
+   "n_restarts": 1,
+   "elbo": -60309.421875,
+   "elbos": [
+    -60309.421875
+   ],
+   "restart": 0,
+   "true_gap": 0.3256621082148712,
+   "acc_sz": 0.3888888888888889,
+   "acc_perm": 0.4444444444444444,
+   "ari": -0.03471098690983969,
+   "labels": "ssssbbssbbsbssbsbsssssbsssssbsbsbsss",
+   "leak_labels": "ssss",
+   "n_label": [
+    25,
+    11,
+    0
+   ],
+   "dominant_time": 0.540611111111111,
+   "breach": 0.7469803445472343,
+   "breach_leakers": [
+    0.000721882438464938,
+    0.0030081412238904814,
+    0.019465604483390075,
+    0.0007725726148546386
+   ],
+   "breach_max_other": 0.09696746153924973,
+   "breach_median_other": 0.011118474228902109,
+   "acc_sz_all_restarts": [
+    0.3888888888888889
+   ]
+  },
+  "13_s1": {
+   "shield": [
+    1,
+    3
+   ],
+   "seed": 1,
+   "n_restarts": 1,
+   "elbo": -58749.7890625,
+   "elbos": [
+    -58749.7890625
+   ],
+   "restart": 0,
+   "true_gap": 0.3256621082148712,
+   "acc_sz": 0.3888888888888889,
+   "acc_perm": 0.4166666666666667,
+   "ari": -0.05183459522422834,
+   "labels": "ssssbbssbbsbsssbbsssssbsssssbsbsssss",
+   "leak_labels": "ssss",
+   "n_label": [
+    26,
+    10,
+    0
+   ],
+   "dominant_time": 0.5400277777777779,
+   "breach": 0.7786290992184934,
+   "breach_leakers": [
+    0.006558446571695242,
+    0.00018802798014627697,
+    0.01362903200972676,
+    0.005298692045027309
+   ],
+   "breach_max_other": 0.10118373524571678,
+   "breach_median_other": 0.010577195559846264,
+   "acc_sz_all_restarts": [
+    0.3888888888888889
+   ]
+  },
+  "13_s2": {
+   "shield": [
+    1,
+    3
+   ],
+   "seed": 2,
+   "n_restarts": 1,
+   "elbo": -62052.53125,
+   "elbos": [
+    -62052.53125
+   ],
+   "restart": 0,
+   "true_gap": 0.3256621082148712,
+   "acc_sz": 0.3888888888888889,
+   "acc_perm": 0.4444444444444444,
+   "ari": -0.03471098690983969,
+   "labels": "ssssbbssbbsbssbsbsssssbsssssbsbsbsss",
+   "leak_labels": "ssss",
+   "n_label": [
+    25,
+    11,
+    0
+   ],
+   "dominant_time": 0.5398055555555556,
+   "breach": 0.8818063426847604,
+   "breach_leakers": [
+    0.00021271132062983256,
+    0.0028803299757445,
+    0.011275156340521342,
+    0.0002034583765908593
+   ],
+   "breach_max_other": 0.11007876228890234,
+   "breach_median_other": 0.0053660621663693675,
+   "acc_sz_all_restarts": [
+    0.3888888888888889
+   ]
+  },
+  "2_s0": {
+   "shield": [
+    2
+   ],
+   "seed": 0,
+   "n_restarts": 1,
+   "elbo": -60706.7265625,
+   "elbos": [
+    -60706.7265625
+   ],
+   "restart": 0,
+   "true_gap": 0.14808605917728812,
+   "acc_sz": 0.3611111111111111,
+   "acc_perm": 0.4166666666666667,
+   "ari": -0.034544159544159556,
+   "labels": "ssssbbssbbsbssbbbsssssbsssssbsbsbsss",
+   "leak_labels": "ssss",
+   "n_label": [
+    24,
+    12,
+    0
+   ],
+   "dominant_time": 0.5411805555555556,
+   "breach": 0.7552223330384642,
+   "breach_leakers": [
+    0.001487237003681141,
+    0.0012311466453251985,
+    0.01023472677818682,
+    0.003697995081936467
+   ],
+   "breach_max_other": 0.10550711020776449,
+   "breach_median_other": 0.00791550606400282,
+   "acc_sz_all_restarts": [
+    0.3611111111111111
+   ]
+  },
+  "2_s1": {
+   "shield": [
+    2
+   ],
+   "seed": 1,
+   "n_restarts": 1,
+   "elbo": -58464.7734375,
+   "elbos": [
+    -58464.7734375
+   ],
+   "restart": 0,
+   "true_gap": 0.14808605917728812,
+   "acc_sz": 0.3888888888888889,
+   "acc_perm": 0.4166666666666667,
+   "ari": -0.05183459522422834,
+   "labels": "ssssbbssbbsbsssbbsssssbsssssbsbsssss",
+   "leak_labels": "ssss",
+   "n_label": [
+    26,
+    10,
+    0
+   ],
+   "dominant_time": 0.5631111111111111,
+   "breach": 0.8677882945902591,
+   "breach_leakers": [
+    0.008265633449513476,
+    0.00026025101669291395,
+    0.018029950317647758,
+    0.00910037017803722
+   ],
+   "breach_max_other": 0.10555990082746991,
+   "breach_median_other": 0.013436581553781912,
+   "acc_sz_all_restarts": [
+    0.3888888888888889
+   ]
+  },
+  "2_s2": {
+   "shield": [
+    2
+   ],
+   "seed": 2,
+   "n_restarts": 1,
+   "elbo": -61490.046875,
+   "elbos": [
+    -61490.046875
+   ],
+   "restart": 0,
+   "true_gap": 0.14808605917728812,
+   "acc_sz": 0.4166666666666667,
+   "acc_perm": 0.4444444444444444,
+   "ari": -0.049062796924937466,
+   "labels": "ssssbbssbbsbssssbsssssbsssssbsbsssss",
+   "leak_labels": "ssss",
+   "n_label": [
+    27,
+    9,
+    0
+   ],
+   "dominant_time": 0.5565277777777777,
+   "breach": 0.9109700099195908,
+   "breach_leakers": [
+    0.00023952869414789468,
+    0.004436392999223049,
+    0.0018544166300931142,
+    1.959749937352484e-05
+   ],
+   "breach_max_other": 0.10689759595285997,
+   "breach_median_other": 0.006715854959100098,
+   "acc_sz_all_restarts": [
+    0.4166666666666667
+   ]
+  },
+  "23_s0": {
+   "shield": [
+    2,
+    3
+   ],
+   "seed": 0,
+   "n_restarts": 1,
+   "elbo": -60334.4921875,
+   "elbos": [
+    -60334.4921875
+   ],
+   "restart": 0,
+   "true_gap": 0.06918648526329285,
+   "acc_sz": 0.3611111111111111,
+   "acc_perm": 0.4166666666666667,
+   "ari": -0.04706574496249449,
+   "labels": "ssssbbssbbsbssbbbsssssbsssssbsbsssss",
+   "leak_labels": "ssss",
+   "n_label": [
+    25,
+    11,
+    0
+   ],
+   "dominant_time": 0.5472222222222222,
+   "breach": 0.7908809053282502,
+   "breach_leakers": [
+    0.001400598789323304,
+    0.0008103395686347437,
+    0.008632677869024885,
+    0.0016231742820966844
+   ],
+   "breach_max_other": 0.11782377588462589,
+   "breach_median_other": 0.006713207790382092,
+   "acc_sz_all_restarts": [
+    0.3611111111111111
+   ]
+  },
+  "23_s1": {
+   "shield": [
+    2,
+    3
+   ],
+   "seed": 1,
+   "n_restarts": 1,
+   "elbo": -58625.71484375,
+   "elbos": [
+    -58625.71484375
+   ],
+   "restart": 0,
+   "true_gap": 0.06918648526329285,
+   "acc_sz": 0.3888888888888889,
+   "acc_perm": 0.4166666666666667,
+   "ari": -0.05183459522422834,
+   "labels": "ssssbbssbbsbsssbbsssssbsssssbsbsssss",
+   "leak_labels": "ssss",
+   "n_label": [
+    26,
+    10,
+    0
+   ],
+   "dominant_time": 0.5605833333333334,
+   "breach": 0.8904322264097351,
+   "breach_leakers": [
+    0.008498525199725826,
+    0.0002577650869994841,
+    0.018198704704268653,
+    0.006360575254107381
+   ],
+   "breach_max_other": 0.11014539894897513,
+   "breach_median_other": 0.013643532544797887,
+   "acc_sz_all_restarts": [
+    0.3888888888888889
+   ]
+  },
+  "23_s2": {
+   "shield": [
+    2,
+    3
+   ],
+   "seed": 2,
+   "n_restarts": 1,
+   "elbo": -61071.171875,
+   "elbos": [
+    -61071.171875
+   ],
+   "restart": 0,
+   "true_gap": 0.06918648526329285,
+   "acc_sz": 0.4166666666666667,
+   "acc_perm": 0.4444444444444444,
+   "ari": -0.049062796924937466,
+   "labels": "ssssbbssbbsbssssbsssssbsssssbsbsssss",
+   "leak_labels": "ssss",
+   "n_label": [
+    27,
+    9,
+    0
+   ],
+   "dominant_time": 0.562125,
+   "breach": 0.9183647334720799,
+   "breach_leakers": [
+    0.00018822982085575646,
+    0.0045767216501764185,
+    0.002331031794930105,
+    0.00031893543950456404
+   ],
+   "breach_max_other": 0.11054601164912192,
+   "breach_median_other": 0.007462195349606016,
+   "acc_sz_all_restarts": [
+    0.4166666666666667
+   ]
+  },
+  "3_s0": {
+   "shield": [
+    3
+   ],
+   "seed": 0,
+   "n_restarts": 1,
+   "elbo": -60256.5625,
+   "elbos": [
+    -60256.5625
+   ],
+   "restart": 0,
+   "true_gap": 0.3442032699638542,
+   "acc_sz": 0.3888888888888889,
+   "acc_perm": 0.4444444444444444,
+   "ari": -0.03471098690983969,
+   "labels": "ssssbbssbbsbssbsbsssssbsssssbsbsbsss",
+   "leak_labels": "ssss",
+   "n_label": [
+    25,
+    11,
+    0
+   ],
+   "dominant_time": 0.5405277777777777,
+   "breach": 0.7469281813855351,
+   "breach_leakers": [
+    0.0006233385489959886,
+    0.003036567360499287,
+    0.018965806113221406,
+    0.0006989824015555257
+   ],
+   "breach_max_other": 0.09805391176750544,
+   "breach_median_other": 0.011396883199523589,
+   "acc_sz_all_restarts": [
+    0.3888888888888889
+   ]
+  },
+  "3_s1": {
+   "shield": [
+    3
+   ],
+   "seed": 1,
+   "n_restarts": 1,
+   "elbo": -58493.3984375,
+   "elbos": [
+    -58493.3984375
+   ],
+   "restart": 0,
+   "true_gap": 0.3442032699638542,
+   "acc_sz": 0.3888888888888889,
+   "acc_perm": 0.4166666666666667,
+   "ari": -0.05183459522422834,
+   "labels": "ssssbbssbbsbsssbbsssssbsssssbsbsssss",
+   "leak_labels": "ssss",
+   "n_label": [
+    26,
+    10,
+    0
+   ],
+   "dominant_time": 0.5398750000000001,
+   "breach": 0.7905164145199917,
+   "breach_leakers": [
+    0.005279168350162289,
+    0.0002384992266799557,
+    0.01355224163503066,
+    0.0040746136066713845
+   ],
+   "breach_max_other": 0.10437320969886854,
+   "breach_median_other": 0.010371178826844907,
+   "acc_sz_all_restarts": [
+    0.3888888888888889
+   ]
+  },
+  "3_s2": {
+   "shield": [
+    3
+   ],
+   "seed": 2,
+   "n_restarts": 1,
+   "elbo": -62014.9375,
+   "elbos": [
+    -62014.9375
+   ],
+   "restart": 0,
+   "true_gap": 0.3442032699638542,
+   "acc_sz": 0.3888888888888889,
+   "acc_perm": 0.4444444444444444,
+   "ari": -0.03471098690983969,
+   "labels": "ssssbbssbbsbssbsbsssssbsssssbsbsbsss",
+   "leak_labels": "ssss",
+   "n_label": [
+    25,
+    11,
+    0
+   ],
+   "dominant_time": 0.5413194444444444,
+   "breach": 0.8810884462381969,
+   "breach_leakers": [
+    0.00025381177628269747,
+    0.0030906613661698668,
+    0.010671169890370091,
+    0.00024922874367727665
+   ],
+   "breach_max_other": 0.11116739213467008,
+   "breach_median_other": 0.005354353159135905,
+   "acc_sz_all_restarts": [
+    0.3888888888888889
+   ]
+  }
+ },
+ "options": {
+  "shield_none": {
+   "true_gap": 0.40262792663413016,
+   "n_seeds": 3,
+   "breach": 1.0729193365869192,
+   "acc_sz": 0.49074074074074076,
+   "acc_perm": 0.5092592592592593,
+   "ari": -0.02101821795725098,
+   "leak_labels": [
+    "zzzz",
+    "ssss",
+    "ssss"
+   ]
+  },
+  "shield_0": {
+   "true_gap": 0.4052502815833776,
+   "n_seeds": 3,
+   "breach": 0.7890789341758658,
+   "acc_sz": 0.3888888888888889,
+   "acc_perm": 0.4351851851851852,
+   "ari": -0.04041885634796924,
+   "leak_labels": [
+    "ssss",
+    "ssss",
+    "ssss"
+   ]
+  },
+  "shield_1": {
+   "true_gap": 0.3913906586381426,
+   "n_seeds": 3,
+   "breach": 0.7845297961358146,
+   "acc_sz": 0.3888888888888889,
+   "acc_perm": 0.4351851851851852,
+   "ari": -0.04041885634796924,
+   "leak_labels": [
+    "ssss",
+    "ssss",
+    "ssss"
+   ]
+  },
+  "shield_2": {
+   "true_gap": 0.14808605917728812,
+   "n_seeds": 3,
+   "breach": 0.8446602125161048,
+   "acc_sz": 0.3888888888888889,
+   "acc_perm": 0.4259259259259259,
+   "ari": -0.04514718389777512,
+   "leak_labels": [
+    "ssss",
+    "ssss",
+    "ssss"
+   ]
+  },
+  "shield_3": {
+   "true_gap": 0.3442032699638542,
+   "n_seeds": 3,
+   "breach": 0.8061776807145745,
+   "acc_sz": 0.3888888888888889,
+   "acc_perm": 0.4351851851851852,
+   "ari": -0.04041885634796924,
+   "leak_labels": [
+    "ssss",
+    "ssss",
+    "ssss"
+   ]
+  },
+  "shield_01": {
+   "true_gap": 0.3942405073143167,
+   "n_seeds": 3,
+   "breach": 0.7896060661189145,
+   "acc_sz": 0.3888888888888889,
+   "acc_perm": 0.4351851851851852,
+   "ari": -0.04041885634796924,
+   "leak_labels": [
+    "ssss",
+    "ssss",
+    "ssss"
+   ]
+  },
+  "shield_02": {
+   "true_gap": 0.14432437157161893,
+   "n_seeds": 3,
+   "breach": 0.8544048370927099,
+   "acc_sz": 0.3888888888888889,
+   "acc_perm": 0.4259259259259259,
+   "ari": -0.04932104570388677,
+   "leak_labels": [
+    "ssss",
+    "ssss",
+    "ssss"
+   ]
+  },
+  "shield_03": {
+   "true_gap": 0.34570211005954654,
+   "n_seeds": 3,
+   "breach": 0.8151937004519114,
+   "acc_sz": 0.3888888888888889,
+   "acc_perm": 0.4351851851851852,
+   "ari": -0.04041885634796924,
+   "leak_labels": [
+    "ssss",
+    "ssss",
+    "ssss"
+   ]
+  },
+  "shield_12": {
+   "true_gap": 0.13098259133531442,
+   "n_seeds": 3,
+   "breach": 0.8424885760049827,
+   "acc_sz": 0.3888888888888889,
+   "acc_perm": 0.4259259259259259,
+   "ari": -0.04514718389777512,
+   "leak_labels": [
+    "ssss",
+    "ssss",
+    "ssss"
+   ]
+  },
+  "shield_13": {
+   "true_gap": 0.3256621082148712,
+   "n_seeds": 3,
+   "breach": 0.8024719288168294,
+   "acc_sz": 0.3888888888888889,
+   "acc_perm": 0.4351851851851852,
+   "ari": -0.04041885634796924,
+   "leak_labels": [
+    "ssss",
+    "ssss",
+    "ssss"
+   ]
+  },
+  "shield_23": {
+   "true_gap": 0.06918648526329285,
+   "n_seeds": 3,
+   "breach": 0.866559288403355,
+   "acc_sz": 0.3888888888888889,
+   "acc_perm": 0.4259259259259259,
+   "ari": -0.04932104570388677,
+   "leak_labels": [
+    "ssss",
+    "ssss",
+    "ssss"
+   ]
+  },
+  "shield_012": {
+   "true_gap": 0.12776761667749703,
+   "n_seeds": 3,
+   "breach": 0.8537759040648897,
+   "acc_sz": 0.3888888888888889,
+   "acc_perm": 0.4259259259259259,
+   "ari": -0.04932104570388677,
+   "leak_labels": [
+    "ssss",
+    "ssss",
+    "ssss"
+   ]
+  },
+  "shield_013": {
+   "true_gap": 0.32745230082876553,
+   "n_seeds": 3,
+   "breach": 0.8085728092434402,
+   "acc_sz": 0.3796296296296296,
+   "acc_perm": 0.4259259259259259,
+   "ari": -0.040363247226075864,
+   "leak_labels": [
+    "ssss",
+    "ssss",
+    "ssss"
+   ]
+  },
+  "shield_023": {
+   "true_gap": 0.06167451330792595,
+   "n_seeds": 3,
+   "breach": 0.8764823643919583,
+   "acc_sz": 0.3888888888888889,
+   "acc_perm": 0.4259259259259259,
+   "ari": -0.04932104570388677,
+   "leak_labels": [
+    "ssss",
+    "ssss",
+    "ssss"
+   ]
+  },
+  "shield_123": {
+   "true_gap": 0.04715941447572902,
+   "n_seeds": 3,
+   "breach": 0.8686726633656013,
+   "acc_sz": 0.3796296296296296,
+   "acc_perm": 0.4166666666666667,
+   "ari": -0.05024497847031706,
+   "leak_labels": [
+    "ssss",
+    "ssss",
+    "ssss"
+   ]
+  },
+  "shield_0123": {
+   "true_gap": 0.040297464050464527,
+   "n_seeds": 3,
+   "breach": 1.0143744188133066,
+   "acc_sz": 0.4537037037037037,
+   "acc_perm": 0.47222222222222227,
+   "ari": -0.033632464049721936,
+   "leak_labels": [
+    "ssss",
+    "ssss",
+    "ssss"
+   ]
+  },
+  "recruit_3": {
+   "true_gap": 0.32269622437850387,
+   "n_seeds": 3,
+   "breach": 1.101864190716493,
+   "acc_sz": 0.46296296296296297,
+   "acc_perm": 0.48148148148148145,
+   "ari": -0.01760071269320887
+  },
+  "recruit_23": {
+   "true_gap": 0.1872959514328052,
+   "n_seeds": 3,
+   "breach": 1.1647190085735286,
+   "acc_sz": 0.4351851851851852,
+   "acc_perm": 0.47222222222222215,
+   "ari": -0.012317753131440165
+  },
+  "recruit_123": {
+   "true_gap": 0.15802102700352272,
+   "n_seeds": 3,
+   "breach": 1.1905167472320513,
+   "acc_sz": 0.40740740740740744,
+   "acc_perm": 0.46296296296296297,
+   "ari": -0.005170742391011098
+  },
+  "recruit_0123": {
+   "true_gap": 0.13004555257261785,
+   "n_seeds": 3,
+   "breach": 1.2451527024288562,
+   "acc_sz": 0.3796296296296296,
+   "acc_perm": 0.4537037037037037,
+   "ari": 0.003849694074610908
+  }
+ },
+ "numpy_breach": {
+  "shield_none": 0.6805810059452012,
+  "shield_0": 0.6746692125898367,
+  "shield_1": 0.6498264660219889,
+  "shield_2": 0.16882665221298007,
+  "shield_3": 0.5971553307344025,
+  "shield_01": 0.6462805283995975,
+  "shield_02": 0.15751484854478784,
+  "shield_03": 0.5839350340916093,
+  "shield_12": 0.13532289105617926,
+  "shield_13": 0.5640737946319401,
+  "shield_23": 0.07713752134898795,
+  "shield_012": 0.12629904234997344,
+  "shield_013": 0.5530728599222285,
+  "shield_023": 0.0598651765715989,
+  "shield_123": 0.04118639273914485,
+  "shield_0123": 0.02605308706147952,
+  "recruit_3": 1.6621765137414968,
+  "recruit_23": 1.9466597429790966,
+  "recruit_123": 2.928476367924185,
+  "recruit_0123": 3.749706917414786
+ },
+ "correlations": {
+  "breach_vs_gap_shield16": {
+   "n": 16,
+   "pearson": -0.2962194415225756,
+   "spearman": -0.6352941176470589
+  },
+  "breach_vs_gap_all20": {
+   "n": 20,
+   "pearson": -0.2569690008801295,
+   "spearman": -0.524812030075188
+  },
+  "ari_vs_gap_shield16": {
+   "n": 16,
+   "pearson": 0.5782476431393756,
+   "spearman": 0.5665573193775594
+  },
+  "numpy_breach_vs_gap_shield16": {
+   "pearson": 0.9955491307519145,
+   "spearman": 0.988235294117647
+  },
+  "original_vs_numpy_breach_shield16": {
+   "pearson": -0.28102420397410466,
+   "spearman": -0.611764705882353
+  },
+  "delta_elbo_vs_gap": {
+   "n": 8,
+   "pearson": 0.6416745066629901,
+   "spearman": 0.7142857142857144
+  },
+  "control_breach_vs_gap": {
+   "n": 16,
+   "pearson": 0.9874745991777909,
+   "spearman": 0.9205882352941176
+  },
+  "control_delta_elbo_per_step_vs_gap": {
+   "n": 16,
+   "pearson": 0.795474593098748,
+   "spearman": 0.5852941176470587
+  },
+  "control_numpy_breach_vs_gap": {
+   "n": 16,
+   "pearson": 0.4290353914045084,
+   "spearman": 0.6176470588235293
+  },
+  "control_original_vs_numpy_breach": {
+   "n": 16,
+   "pearson": 0.31377793499224443,
+   "spearman": 0.5147058823529412
+  },
+  "control2_breach_vs_gap": {
+   "n": 16,
+   "pearson": -0.9780565456937319,
+   "spearman": -0.9088235294117648
+  },
+  "control2_numpy_breach_vs_gap": {
+   "n": 16,
+   "pearson": 0.9969649040572758,
+   "spearman": 0.988235294117647
+  },
+  "control2_original_vs_numpy_breach": {
+   "n": 16,
+   "pearson": -0.9899949270223785,
+   "spearman": -0.95
+  }
+ },
+ "elbo_breach": {
+  "none_s0": {
+   "true_gap": 0.40262792663413016,
+   "delta_elbo_per_step": 1.13726171875,
+   "elbo_nomask": -58368.3828125,
+   "elbo_blanket": -60642.90625
+  },
+  "0_s0": {
+   "true_gap": 0.4052502815833776,
+   "delta_elbo_per_step": 1.171111328125,
+   "elbo_nomask": -58346.63671875,
+   "elbo_blanket": -60688.859375
+  },
+  "123_s0": {
+   "true_gap": 0.04715941447572902,
+   "delta_elbo_per_step": 0.932447265625,
+   "elbo_nomask": -58461.71484375,
+   "elbo_blanket": -60326.609375
+  },
+  "2_s0": {
+   "true_gap": 0.14808605917728812,
+   "delta_elbo_per_step": 1.15019921875,
+   "elbo_nomask": -58406.328125,
+   "elbo_blanket": -60706.7265625
+  },
+  "0123_s0": {
+   "true_gap": 0.040297464050464527,
+   "delta_elbo_per_step": 0.43097265625,
+   "elbo_nomask": -58433.09375,
+   "elbo_blanket": -59295.0390625
+  },
+  "1_s0": {
+   "true_gap": 0.3913906586381426,
+   "delta_elbo_per_step": 1.183603515625,
+   "elbo_nomask": -58322.75390625,
+   "elbo_blanket": -60689.9609375
+  },
+  "3_s0": {
+   "true_gap": 0.3442032699638542,
+   "delta_elbo_per_step": 0.932201171875,
+   "elbo_nomask": -58392.16015625,
+   "elbo_blanket": -60256.5625
+  },
+  "23_s0": {
+   "true_gap": 0.06918648526329285,
+   "delta_elbo_per_step": 0.956744140625,
+   "elbo_nomask": -58421.00390625,
+   "elbo_blanket": -60334.4921875
+  }
+ },
+ "convergence_200_epochs": {
+  "0123_s0_r1": {
+   "50": {
+    "elbo": -58804.62890625,
+    "acc_sz": 0.5555555555555556,
+    "ari": 0.0,
+    "n_label": [
+     36,
+     0,
+     0
+    ],
+    "dominant_time": 0.6976388888888889,
+    "breach": 1.227823052539498
+   },
+   "100": {
+    "elbo": -56493.625,
+    "acc_sz": 0.5555555555555556,
+    "ari": 0.0,
+    "n_label": [
+     36,
+     0,
+     0
+    ],
+    "dominant_time": 0.900986111111111,
+    "breach": 1.318663109553274
+   },
+   "150": {
+    "elbo": -57118.06640625,
+    "acc_sz": 0.5555555555555556,
+    "ari": 0.0,
+    "n_label": [
+     36,
+     0,
+     0
+    ],
+    "dominant_time": 0.8579722222222222,
+    "breach": 1.3610862707435514
+   },
+   "200": {
+    "elbo": -58762.703125,
+    "acc_sz": 0.5555555555555556,
+    "ari": 0.0,
+    "n_label": [
+     36,
+     0,
+     0
+    ],
+    "dominant_time": 0.8229027777777778,
+    "breach": 1.3440559198809545
+   }
+  },
+  "0123_s0_r0": {
+   "50": {
+    "elbo": -59295.0390625,
+    "acc_sz": 0.3611111111111111,
+    "ari": -0.04706574496249449,
+    "n_label": [
+     25,
+     11,
+     0
+    ],
+    "dominant_time": 0.5548888888888889,
+    "breach": 0.8085064999164084
+   },
+   "100": {
+    "elbo": -54618.76171875,
+    "acc_sz": 0.3611111111111111,
+    "ari": -0.025396825396825397,
+    "n_label": [
+     21,
+     15,
+     0
+    ],
+    "dominant_time": 0.6575694444444444,
+    "breach": 0.822491253130496
+   },
+   "150": {
+    "elbo": -57980.50390625,
+    "acc_sz": 0.3333333333333333,
+    "ari": -0.005594235505153365,
+    "n_label": [
+     19,
+     17,
+     0
+    ],
+    "dominant_time": 0.6931944444444444,
+    "breach": 0.8697902861456883
+   },
+   "200": {
+    "elbo": -59642.21875,
+    "acc_sz": 0.3611111111111111,
+    "ari": -0.006674757281553419,
+    "n_label": [
+     20,
+     16,
+     0
+    ],
+    "dominant_time": 0.6580416666666667,
+    "breach": 0.816193487968448
+   }
+  },
+  "none_s0_r0": {
+   "50": {
+    "elbo": -60642.90625,
+    "acc_sz": 0.3888888888888889,
+    "ari": -0.03471098690983969,
+    "n_label": [
+     25,
+     11,
+     0
+    ],
+    "dominant_time": 0.5358055555555555,
+    "breach": 0.7465269423077028
+   },
+   "100": {
+    "elbo": -54958.44921875,
+    "acc_sz": 0.3611111111111111,
+    "ari": -0.025396825396825397,
+    "n_label": [
+     21,
+     15,
+     0
+    ],
+    "dominant_time": 0.6498333333333333,
+    "breach": 0.6976396464088703
+   },
+   "150": {
+    "elbo": -57426.16015625,
+    "acc_sz": 0.4166666666666667,
+    "ari": 0.01994466571402513,
+    "n_label": [
+     19,
+     17,
+     0
+    ],
+    "dominant_time": 0.6682777777777776,
+    "breach": 0.7007631624834354
+   },
+   "200": {
+    "elbo": -60367.28515625,
+    "acc_sz": 0.4166666666666667,
+    "ari": 0.014321819713563602,
+    "n_label": [
+     22,
+     14,
+     0
+    ],
+    "dominant_time": 0.6493194444444446,
+    "breach": 0.6660359968063223
+   }
+  },
+  "none_s0_r1": {
+   "50": {
+    "elbo": -58696.46875,
+    "acc_sz": 0.5555555555555556,
+    "ari": 0.0,
+    "n_label": [
+     36,
+     0,
+     0
+    ],
+    "dominant_time": 0.6951250000000001,
+    "breach": 1.0925858038056946
+   },
+   "100": {
+    "elbo": -57428.91796875,
+    "acc_sz": 0.5555555555555556,
+    "ari": 0.0,
+    "n_label": [
+     36,
+     0,
+     0
+    ],
+    "dominant_time": 0.9109444444444446,
+    "breach": 1.1520069937691977
+   },
+   "150": {
+    "elbo": -55836.5859375,
+    "acc_sz": 0.4722222222222222,
+    "ari": -0.04505565068493155,
+    "n_label": [
+     32,
+     4,
+     0
+    ],
+    "dominant_time": 0.8145972222222224,
+    "breach": 1.1753537138046093
+   },
+   "200": {
+    "elbo": -58470.5859375,
+    "acc_sz": 0.5,
+    "ari": 0.001658374792703104,
+    "n_label": [
+     30,
+     6,
+     0
+    ],
+    "dominant_time": 0.8066527777777779,
+    "breach": 1.1660531525551538
+   }
+  }
+ },
+ "control_exchangeable": {
+  "0123_roles111": {
+   "best": {
+    "restart": 0,
+    "elbo": -51764.640625,
+    "acc_sz": 1.0,
+    "acc_perm": 1.0,
+    "ari": 1.0,
+    "labels": "ssssssssssssssssssssbbbbbbbbzzzzzzzz",
+    "leak_labels": "ssss",
+    "n_label": [
+     20,
+     8,
+     8
+    ],
+    "dominant_time": 0.8777083333333332,
+    "breach": 0.666766367894712,
+    "breach_leakers": [
+     0.01634644591793477,
+     0.01808939627769235,
+     0.01378754575408292,
+     0.012180003871645861
+    ],
+    "breach_max_other": 0.04645282326170763
+   },
+   "runs": [
+    {
+     "restart": 0,
+     "elbo": -51764.640625,
+     "acc_sz": 1.0,
+     "acc_perm": 1.0,
+     "ari": 1.0,
+     "labels": "ssssssssssssssssssssbbbbbbbbzzzzzzzz",
+     "leak_labels": "ssss",
+     "n_label": [
+      20,
+      8,
+      8
+     ],
+     "dominant_time": 0.8777083333333332,
+     "breach": 0.666766367894712,
+     "breach_leakers": [
+      0.01634644591793477,
+      0.01808939627769235,
+      0.01378754575408292,
+      0.012180003871645861
+     ],
+     "breach_max_other": 0.04645282326170763
+    },
+    {
+     "restart": 1,
+     "elbo": -52070.453125,
+     "acc_sz": 1.0,
+     "acc_perm": 1.0,
+     "ari": 1.0,
+     "labels": "zzzzzzzzzzzzzzzzzzzzbbbbbbbbssssssss",
+     "leak_labels": "zzzz",
+     "n_label": [
+      8,
+      8,
+      20
+     ],
+     "dominant_time": 0.8861388888888889,
+     "breach": 0.5151735923680638,
+     "breach_leakers": [
+      0.009235907065287319,
+      0.009902279163778838,
+      0.007711864012703629,
+      0.00570795532411017
+     ],
+     "breach_max_other": 0.04286826680609579
+    }
+   ]
+  },
+  "0123_roles444": {
+   "best": {
+    "restart": 1,
+    "elbo": -40603.84375,
+    "acc_sz": 1.0,
+    "acc_perm": 1.0,
+    "ari": 1.0,
+    "labels": "zzzzzzzzzzzzzzzzzzzzbbbbbbbbssssssss",
+    "leak_labels": "zzzz",
+    "n_label": [
+     8,
+     8,
+     20
+    ],
+    "dominant_time": 0.8284722222222222,
+    "breach": 1.3472118473194115,
+    "breach_leakers": [
+     0.031174857349822838,
+     0.03156286301429323,
+     0.02570160044585923,
+     0.02654662756249815
+    ],
+    "breach_max_other": 0.07800983950532059
+   },
+   "runs": [
+    {
+     "restart": 0,
+     "elbo": -43092.671875,
+     "acc_sz": 1.0,
+     "acc_perm": 1.0,
+     "ari": 1.0,
+     "labels": "ssssssssssssssssssssbbbbbbbbzzzzzzzz",
+     "leak_labels": "ssss",
+     "n_label": [
+      20,
+      8,
+      8
+     ],
+     "dominant_time": 0.7521527777777779,
+     "breach": 3.292952940392718,
+     "breach_leakers": [
+      0.1389088866237369,
+      0.14442634601737403,
+      0.12978232055204186,
+      0.12456597139387315
+     ],
+     "breach_max_other": 0.14293491507827194
+    },
+    {
+     "restart": 1,
+     "elbo": -40603.84375,
+     "acc_sz": 1.0,
+     "acc_perm": 1.0,
+     "ari": 1.0,
+     "labels": "zzzzzzzzzzzzzzzzzzzzbbbbbbbbssssssss",
+     "leak_labels": "zzzz",
+     "n_label": [
+      8,
+      8,
+      20
+     ],
+     "dominant_time": 0.8284722222222222,
+     "breach": 1.3472118473194115,
+     "breach_leakers": [
+      0.031174857349822838,
+      0.03156286301429323,
+      0.02570160044585923,
+      0.02654662756249815
+     ],
+     "breach_max_other": 0.07800983950532059
+    }
+   ]
+  },
+  "none_roles111": {
+   "best": {
+    "restart": 0,
+    "elbo": -54671.31640625,
+    "acc_sz": 1.0,
+    "acc_perm": 1.0,
+    "ari": 1.0,
+    "labels": "ssssssssssssssssssssbbbbbbbbzzzzzzzz",
+    "leak_labels": "ssss",
+    "n_label": [
+     20,
+     8,
+     8
+    ],
+    "dominant_time": 0.8309722222222222,
+    "breach": 1.1154830566236507,
+    "breach_leakers": [
+     0.02752858397378044,
+     0.04662186938072477,
+     0.10367151760387872,
+     0.0017393861753550732
+    ],
+    "breach_max_other": 0.08554450562208271
+   },
+   "runs": [
+    {
+     "restart": 0,
+     "elbo": -54671.31640625,
+     "acc_sz": 1.0,
+     "acc_perm": 1.0,
+     "ari": 1.0,
+     "labels": "ssssssssssssssssssssbbbbbbbbzzzzzzzz",
+     "leak_labels": "ssss",
+     "n_label": [
+      20,
+      8,
+      8
+     ],
+     "dominant_time": 0.8309722222222222,
+     "breach": 1.1154830566236507,
+     "breach_leakers": [
+      0.02752858397378044,
+      0.04662186938072477,
+      0.10367151760387872,
+      0.0017393861753550732
+     ],
+     "breach_max_other": 0.08554450562208271
+    },
+    {
+     "restart": 1,
+     "elbo": -54800.16796875,
+     "acc_sz": 1.0,
+     "acc_perm": 1.0,
+     "ari": 1.0,
+     "labels": "zzzzzzzzzzzzzzzzzzzzbbbbbbbbssssssss",
+     "leak_labels": "zzzz",
+     "n_label": [
+      8,
+      8,
+      20
+     ],
+     "dominant_time": 0.8437638888888889,
+     "breach": 0.9140849873631145,
+     "breach_leakers": [
+      0.02217417414714118,
+      0.04063753558015859,
+      0.0952417659965159,
+      0.0009060717664556295
+     ],
+     "breach_max_other": 0.06945591207556934
+    }
+   ]
+  },
+  "none_roles444": {
+   "best": {
+    "restart": 1,
+    "elbo": -42709.01171875,
+    "acc_sz": 0.9722222222222222,
+    "acc_perm": 0.9722222222222222,
+    "ari": 0.9092364334880743,
+    "labels": "zzszzzzzzzzzzzzzzzzzbbbbbbbbssssssss",
+    "leak_labels": "zzsz",
+    "n_label": [
+     9,
+     8,
+     19
+    ],
+    "dominant_time": 0.7956527777777779,
+    "breach": 1.5197273692212925,
+    "breach_leakers": [
+     0.04428018452000182,
+     0.06394464437139591,
+     0.11404219772211244,
+     0.01759075877878369
+    ],
+    "breach_max_other": 0.07739142636944596
+   },
+   "runs": [
+    {
+     "restart": 0,
+     "elbo": -44968.25,
+     "acc_sz": 1.0,
+     "acc_perm": 1.0,
+     "ari": 1.0,
+     "labels": "ssssssssssssssssssssbbbbbbbbzzzzzzzz",
+     "leak_labels": "ssss",
+     "n_label": [
+      20,
+      8,
+      8
+     ],
+     "dominant_time": 0.7189027777777777,
+     "breach": 3.4254279400245213,
+     "breach_leakers": [
+      0.149546079867235,
+      0.1821333873497608,
+      0.13138148689134077,
+      0.07888660737968167
+     ],
+     "breach_max_other": 0.15665641134389208
+    },
+    {
+     "restart": 1,
+     "elbo": -42709.01171875,
+     "acc_sz": 0.9722222222222222,
+     "acc_perm": 0.9722222222222222,
+     "ari": 0.9092364334880743,
+     "labels": "zzszzzzzzzzzzzzzzzzzbbbbbbbbssssssss",
+     "leak_labels": "zzsz",
+     "n_label": [
+      9,
+      8,
+      19
+     ],
+     "dominant_time": 0.7956527777777779,
+     "breach": 1.5197273692212925,
+     "breach_leakers": [
+      0.04428018452000182,
+      0.06394464437139591,
+      0.11404219772211244,
+      0.01759075877878369
+     ],
+     "breach_max_other": 0.07739142636944596
+    }
+   ]
+  }
+ },
+ "control_grid": {
+  "shield_none": {
+   "true_gap": 0.19723736336459652,
+   "n_seeds": 3,
+   "acc_sz": 1.0,
+   "acc_perm": 1.0,
+   "n_perfect": 3,
+   "ari": 1.0,
+   "breach": 1.3790369039069426,
+   "breach_leakers": [
+    0.024928887249980658,
+    0.043961136987815085,
+    0.1326911960807995,
+    0.0029989300155664664
+   ],
+   "breach_max_other": 0.12170551821792852,
+   "leak_labels": [
+    "ssss",
+    "ssss",
+    "ssss"
+   ],
+   "labels": [
+    "ssssssssssssssssssssbbbbbbbbzzzzzzzz",
+    "ssssssssssssssssssssbbbbbbbbzzzzzzzz",
+    "ssssssssssssssssssssbbbbbbbbzzzzzzzz"
+   ],
+   "delta_elbo_per_step": 2.771994140625
+  },
+  "shield_0": {
+   "true_gap": 0.19691060431425456,
+   "n_seeds": 3,
+   "acc_sz": 1.0,
+   "acc_perm": 1.0,
+   "n_perfect": 3,
+   "ari": 1.0,
+   "breach": 1.3869125680754977,
+   "breach_leakers": [
+    0.013907346198424967,
+    0.044753881431651675,
+    0.13514701283886268,
+    0.003243971270148601
+   ],
+   "breach_max_other": 0.1230203692993291,
+   "leak_labels": [
+    "ssss",
+    "ssss",
+    "ssss"
+   ],
+   "labels": [
+    "ssssssssssssssssssssbbbbbbbbzzzzzzzz",
+    "ssssssssssssssssssssbbbbbbbbzzzzzzzz",
+    "ssssssssssssssssssssbbbbbbbbzzzzzzzz"
+   ],
+   "delta_elbo_per_step": 2.794826171875
+  },
+  "shield_1": {
+   "true_gap": 0.18405292147779662,
+   "n_seeds": 3,
+   "acc_sz": 1.0,
+   "acc_perm": 1.0,
+   "n_perfect": 3,
+   "ari": 1.0,
+   "breach": 1.3418314343841444,
+   "breach_leakers": [
+    0.026356751515207555,
+    0.014054455133585164,
+    0.13885789341105417,
+    0.00289562608129168
+   ],
+   "breach_max_other": 0.11878863825815482,
+   "leak_labels": [
+    "ssss",
+    "ssss",
+    "ssss"
+   ],
+   "labels": [
+    "ssssssssssssssssssssbbbbbbbbzzzzzzzz",
+    "ssssssssssssssssssssbbbbbbbbzzzzzzzz",
+    "ssssssssssssssssssssbbbbbbbbzzzzzzzz"
+   ],
+   "delta_elbo_per_step": 2.69861328125
+  },
+  "shield_2": {
+   "true_gap": 0.03756940968496636,
+   "n_seeds": 3,
+   "acc_sz": 1.0,
+   "acc_perm": 1.0,
+   "n_perfect": 3,
+   "ari": 1.0,
+   "breach": 0.9542740322969078,
+   "breach_leakers": [
+    0.023088416677661705,
+    0.04400543313048807,
+    0.012086203298505368,
+    0.0021100283737517747
+   ],
+   "breach_max_other": 0.0851128060185612,
+   "leak_labels": [
+    "ssss",
+    "ssss",
+    "ssss"
+   ],
+   "labels": [
+    "ssssssssssssssssssssbbbbbbbbzzzzzzzz",
+    "ssssssssssssssssssssbbbbbbbbzzzzzzzz",
+    "ssssssssssssssssssssbbbbbbbbzzzzzzzz"
+   ],
+   "delta_elbo_per_step": 2.410859375
+  },
+  "shield_3": {
+   "true_gap": 0.16251686359512263,
+   "n_seeds": 3,
+   "acc_sz": 1.0,
+   "acc_perm": 1.0,
+   "n_perfect": 3,
+   "ari": 1.0,
+   "breach": 1.3505599468935312,
+   "breach_leakers": [
+    0.0236376836966599,
+    0.042605075340261554,
+    0.13323945491456493,
+    0.00982172288293548
+   ],
+   "breach_max_other": 0.12061908128897403,
+   "leak_labels": [
+    "ssss",
+    "ssss",
+    "ssss"
+   ],
+   "labels": [
+    "ssssssssssssssssssssbbbbbbbbzzzzzzzz",
+    "ssssssssssssssssssssbbbbbbbbzzzzzzzz",
+    "ssssssssssssssssssssbbbbbbbbzzzzzzzz"
+   ],
+   "delta_elbo_per_step": 2.848193359375
+  },
+  "shield_01": {
+   "true_gap": 0.18322364527074342,
+   "n_seeds": 3,
+   "acc_sz": 1.0,
+   "acc_perm": 1.0,
+   "n_perfect": 3,
+   "ari": 1.0,
+   "breach": 1.3798328563208804,
+   "breach_leakers": [
+    0.014289015276438962,
+    0.014159310161087624,
+    0.1378616885717007,
+    0.003242882622504569
+   ],
+   "breach_max_other": 0.12479606707256885,
+   "leak_labels": [
+    "ssss",
+    "ssss",
+    "ssss"
+   ],
+   "labels": [
+    "ssssssssssssssssssssbbbbbbbbzzzzzzzz",
+    "ssssssssssssssssssssbbbbbbbbzzzzzzzz",
+    "ssssssssssssssssssssbbbbbbbbzzzzzzzz"
+   ],
+   "delta_elbo_per_step": 2.961427734375
+  },
+  "shield_02": {
+   "true_gap": 0.03301845401432857,
+   "n_seeds": 3,
+   "acc_sz": 1.0,
+   "acc_perm": 1.0,
+   "n_perfect": 3,
+   "ari": 1.0,
+   "breach": 0.9495764141380524,
+   "breach_leakers": [
+    0.013533730268037133,
+    0.04501173072870209,
+    0.012230300207638045,
+    0.002098804244205018
+   ],
+   "breach_max_other": 0.08570550123512406,
+   "leak_labels": [
+    "ssss",
+    "ssss",
+    "ssss"
+   ],
+   "labels": [
+    "ssssssssssssssssssssbbbbbbbbzzzzzzzz",
+    "ssssssssssssssssssssbbbbbbbbzzzzzzzz",
+    "ssssssssssssssssssssbbbbbbbbzzzzzzzz"
+   ],
+   "delta_elbo_per_step": 2.4670390625
+  },
+  "shield_03": {
+   "true_gap": 0.16278533980034027,
+   "n_seeds": 3,
+   "acc_sz": 1.0,
+   "acc_perm": 1.0,
+   "n_perfect": 3,
+   "ari": 1.0,
+   "breach": 1.3851143685762672,
+   "breach_leakers": [
+    0.012430902784482037,
+    0.043359156370281836,
+    0.13541073421920777,
+    0.010382185207790254
+   ],
+   "breach_max_other": 0.12533484185254273,
+   "leak_labels": [
+    "ssss",
+    "ssss",
+    "ssss"
+   ],
+   "labels": [
+    "ssssssssssssssssssssbbbbbbbbzzzzzzzz",
+    "ssssssssssssssssssssbbbbbbbbzzzzzzzz",
+    "ssssssssssssssssssssbbbbbbbbzzzzzzzz"
+   ],
+   "delta_elbo_per_step": 2.97084375
+  },
+  "shield_12": {
+   "true_gap": 0.015166830307698831,
+   "n_seeds": 3,
+   "acc_sz": 1.0,
+   "acc_perm": 1.0,
+   "n_perfect": 3,
+   "ari": 1.0,
+   "breach": 0.9366148002968343,
+   "breach_leakers": [
+    0.025131956640061587,
+    0.015155872626403166,
+    0.013438030922053682,
+    0.0022639722577038057
+   ],
+   "breach_max_other": 0.08388168576117168,
+   "leak_labels": [
+    "ssss",
+    "ssss",
+    "ssss"
+   ],
+   "labels": [
+    "ssssssssssssssssssssbbbbbbbbzzzzzzzz",
+    "ssssssssssssssssssssbbbbbbbbzzzzzzzz",
+    "ssssssssssssssssssssbbbbbbbbzzzzzzzz"
+   ],
+   "delta_elbo_per_step": 2.53971875
+  },
+  "shield_13": {
+   "true_gap": 0.14866474238203864,
+   "n_seeds": 3,
+   "acc_sz": 1.0,
+   "acc_perm": 1.0,
+   "n_perfect": 3,
+   "ari": 1.0,
+   "breach": 1.3423682436210616,
+   "breach_leakers": [
+    0.025353834570697953,
+    0.012979481832122866,
+    0.13889747526459248,
+    0.010992108722541416
+   ],
+   "breach_max_other": 0.12005012746364352,
+   "leak_labels": [
+    "ssss",
+    "ssss",
+    "ssss"
+   ],
+   "labels": [
+    "ssssssssssssssssssssbbbbbbbbzzzzzzzz",
+    "ssssssssssssssssssssbbbbbbbbzzzzzzzz",
+    "ssssssssssssssssssssbbbbbbbbzzzzzzzz"
+   ],
+   "delta_elbo_per_step": 2.84828515625
+  },
+  "shield_23": {
+   "true_gap": 0.027413615120359225,
+   "n_seeds": 3,
+   "acc_sz": 1.0,
+   "acc_perm": 1.0,
+   "n_perfect": 3,
+   "ari": 1.0,
+   "breach": 0.9612629890275537,
+   "breach_leakers": [
+    0.021596964195368162,
+    0.042074805496085256,
+    0.011478501989166667,
+    0.010795860370311364
+   ],
+   "breach_max_other": 0.0876538020873278,
+   "leak_labels": [
+    "ssss",
+    "ssss",
+    "ssss"
+   ],
+   "labels": [
+    "ssssssssssssssssssssbbbbbbbbzzzzzzzz",
+    "ssssssssssssssssssssbbbbbbbbzzzzzzzz",
+    "ssssssssssssssssssssbbbbbbbbzzzzzzzz"
+   ],
+   "delta_elbo_per_step": 2.563912109375
+  },
+  "shield_012": {
+   "true_gap": 0.009229544969915793,
+   "n_seeds": 3,
+   "acc_sz": 1.0,
+   "acc_perm": 1.0,
+   "n_perfect": 3,
+   "ari": 1.0,
+   "breach": 0.9287104565241022,
+   "breach_leakers": [
+    0.014071835137072441,
+    0.014560791805062792,
+    0.012807812835179214,
+    0.002079491263033787
+   ],
+   "breach_max_other": 0.0854578036398902,
+   "leak_labels": [
+    "ssss",
+    "ssss",
+    "ssss"
+   ],
+   "labels": [
+    "ssssssssssssssssssssbbbbbbbbzzzzzzzz",
+    "ssssssssssssssssssssbbbbbbbbzzzzzzzz",
+    "ssssssssssssssssssssbbbbbbbbzzzzzzzz"
+   ],
+   "delta_elbo_per_step": 2.52662890625
+  },
+  "shield_013": {
+   "true_gap": 0.14844567410670706,
+   "n_seeds": 3,
+   "acc_sz": 1.0,
+   "acc_perm": 1.0,
+   "n_perfect": 3,
+   "ari": 1.0,
+   "breach": 1.3413360246423924,
+   "breach_leakers": [
+    0.011912392544787634,
+    0.011566836921865739,
+    0.1415261455566957,
+    0.010146555657021458
+   ],
+   "breach_max_other": 0.12372915625900405,
+   "leak_labels": [
+    "ssss",
+    "ssss",
+    "ssss"
+   ],
+   "labels": [
+    "ssssssssssssssssssssbbbbbbbbzzzzzzzz",
+    "ssssssssssssssssssssbbbbbbbbzzzzzzzz",
+    "ssssssssssssssssssssbbbbbbbbzzzzzzzz"
+   ],
+   "delta_elbo_per_step": 3.00113671875
+  },
+  "shield_023": {
+   "true_gap": 0.02384280022716112,
+   "n_seeds": 3,
+   "acc_sz": 1.0,
+   "acc_perm": 1.0,
+   "n_perfect": 3,
+   "ari": 1.0,
+   "breach": 0.9594964494807829,
+   "breach_leakers": [
+    0.012148400615956753,
+    0.04336381577902922,
+    0.011035490677569667,
+    0.010687443119621701
+   ],
+   "breach_max_other": 0.08912651273950771,
+   "leak_labels": [
+    "ssss",
+    "ssss",
+    "ssss"
+   ],
+   "labels": [
+    "ssssssssssssssssssssbbbbbbbbzzzzzzzz",
+    "ssssssssssssssssssssbbbbbbbbzzzzzzzz",
+    "ssssssssssssssssssssbbbbbbbbzzzzzzzz"
+   ],
+   "delta_elbo_per_step": 2.651068359375
+  },
+  "shield_123": {
+   "true_gap": 0.004892947363224209,
+   "n_seeds": 3,
+   "acc_sz": 1.0,
+   "acc_perm": 1.0,
+   "n_perfect": 3,
+   "ari": 1.0,
+   "breach": 0.9275141686678627,
+   "breach_leakers": [
+    0.02357757850958035,
+    0.013651649228865933,
+    0.012387124390807728,
+    0.01144200206619809
+   ],
+   "breach_max_other": 0.08509253514440474,
+   "leak_labels": [
+    "ssss",
+    "ssss",
+    "ssss"
+   ],
+   "labels": [
+    "ssssssssssssssssssssbbbbbbbbzzzzzzzz",
+    "ssssssssssssssssssssbbbbbbbbzzzzzzzz",
+    "ssssssssssssssssssssbbbbbbbbzzzzzzzz"
+   ],
+   "delta_elbo_per_step": 2.57953125
+  },
+  "shield_0123": {
+   "true_gap": 2.2227812699782135e-05,
+   "n_seeds": 3,
+   "acc_sz": 1.0,
+   "acc_perm": 1.0,
+   "n_perfect": 3,
+   "ari": 1.0,
+   "breach": 0.9260230583365693,
+   "breach_leakers": [
+    0.01265856077460111,
+    0.013055823882104578,
+    0.011781950336937186,
+    0.01096427490103243
+   ],
+   "breach_max_other": 0.08775330779177626,
+   "leak_labels": [
+    "ssss",
+    "ssss",
+    "ssss"
+   ],
+   "labels": [
+    "ssssssssssssssssssssbbbbbbbbzzzzzzzz",
+    "ssssssssssssssssssssbbbbbbbbzzzzzzzz",
+    "ssssssssssssssssssssbbbbbbbbzzzzzzzz"
+   ],
+   "delta_elbo_per_step": 2.62911328125
+  }
+ },
+ "numpy_on_control": {
+  "focused": {
+   "n": 48,
+   "acc_perm_mean": 0.9722222222222222,
+   "n_perfect": 0,
+   "ari_mean": 0.9092364334880741,
+   "ari_min": 0.9092364334880743,
+   "leak_labels": {
+    "ssss": 48
+   }
+  },
+  "flat": {
+   "n": 48,
+   "acc_perm_mean": 0.8506944444444443,
+   "n_perfect": 2,
+   "ari_mean": 0.650594303005304,
+   "ari_min": 0.35951699240632395,
+   "leak_labels": {
+    "zzzz": 20,
+    "zzzs": 9,
+    "zzss": 13,
+    "zszz": 2,
+    "zsss": 4
+   }
+  },
+  "numpy_breach_by_option": {
+   "shield_none": 2.1540845694018187,
+   "shield_0": 2.152483882903687,
+   "shield_1": 2.1349782594497633,
+   "shield_2": 2.134702064498458,
+   "shield_3": 2.113361813668038,
+   "shield_01": 2.1326840098472606,
+   "shield_02": 2.1212560561002483,
+   "shield_03": 2.113121994193618,
+   "shield_12": 2.093966155417245,
+   "shield_13": 2.09638718796112,
+   "shield_23": 2.1374883196781465,
+   "shield_012": 2.0793143016382207,
+   "shield_013": 2.09502151825437,
+   "shield_023": 2.126134376102682,
+   "shield_123": 2.1126584644297517,
+   "shield_0123": 2.098289585770575
+  }
+ },
+ "control2_grid": {
+  "shield_none": {
+   "true_gap": 0.4410982768792948,
+   "n_seeds": 3,
+   "acc_sz": 0.40740740740740744,
+   "acc_perm": 0.6666666666666666,
+   "n_perfect": 0,
+   "ari": 0.23700711049087778,
+   "breach": 2.1893519333984606,
+   "breach_leakers": [
+    0.006489066501984997,
+    0.06048505824614233,
+    0.011294819563276567,
+    0.041750489627599974
+   ],
+   "breach_max_other": 0.15476723857978736,
+   "leak_labels": [
+    "zzzz",
+    "zszs",
+    "zszs"
+   ],
+   "labels": [
+    "zzzzzzzzzzzzzzzzzzzzzzzzzzzzbzbzbzbz",
+    "zszszszszszszszszszszzzzzzzzbbbbbbbb",
+    "zszszszszszszszszszszzzzzzzzbzbzbzbz"
+   ]
+  },
+  "shield_0": {
+   "true_gap": 0.44270553413467795,
+   "n_seeds": 3,
+   "acc_sz": 0.39814814814814814,
+   "acc_perm": 0.6759259259259259,
+   "n_perfect": 0,
+   "ari": 0.2542822506664521,
+   "breach": 2.2273987584192834,
+   "breach_leakers": [
+    0.004947328748502382,
+    0.06283342738865698,
+    0.011002442435319745,
+    0.04365006703963611
+   ],
+   "breach_max_other": 0.15726626818224232,
+   "leak_labels": [
+    "zzzz",
+    "zszs",
+    "zszs"
+   ],
+   "labels": [
+    "zzzzzzzzzzzzzzzzzzzzzzzzzzzzbzbzbzbz",
+    "zszszszszszszszszszszzzzzzzzbbbbbbbb",
+    "zszszszszszszszszszszzzzzzzzbzbzbzbb"
+   ]
+  },
+  "shield_1": {
+   "true_gap": 0.4223844917347854,
+   "n_seeds": 3,
+   "acc_sz": 0.3888888888888889,
+   "acc_perm": 0.6851851851851851,
+   "n_perfect": 0,
+   "ari": 0.27457422892653466,
+   "breach": 2.2121922757745986,
+   "breach_leakers": [
+    0.005618274080104291,
+    0.059014360464227256,
+    0.010149343864952698,
+    0.04349990183192598
+   ],
+   "breach_max_other": 0.15663024342790077,
+   "leak_labels": [
+    "zzzz",
+    "zszs",
+    "zszs"
+   ],
+   "labels": [
+    "zzzzzzzzzzzzzzzzzzzzzzzzzzzzbzbzbzbz",
+    "zszszszszszszszszszszzzzzzzzbbbbbbbb",
+    "zszszszszszszszszszszzzzzzzzbbbzbzbb"
+   ]
+  },
+  "shield_2": {
+   "true_gap": 0.1577445263798758,
+   "n_seeds": 3,
+   "acc_sz": 0.3796296296296296,
+   "acc_perm": 0.6944444444444443,
+   "n_perfect": 0,
+   "ari": 0.2978933433567868,
+   "breach": 2.7514953374210465,
+   "breach_leakers": [
+    0.003229757671047976,
+    0.08747971947320747,
+    0.0028276562020171556,
+    0.06592248524024032
+   ],
+   "breach_max_other": 0.184863460447088,
+   "leak_labels": [
+    "zzzz",
+    "zszs",
+    "zszs"
+   ],
+   "labels": [
+    "zzzzzzzzzzzzzzzzzzzzzzzzzzzzbzbzbzbz",
+    "zszszszszszszszszszszzzzzzzzbbbbbbbb",
+    "zszszszszszszszszszszzzzzzzzbbbbbzbb"
+   ]
+  },
+  "shield_3": {
+   "true_gap": 0.36723360292108964,
+   "n_seeds": 3,
+   "acc_sz": 0.3796296296296296,
+   "acc_perm": 0.6944444444444443,
+   "n_perfect": 0,
+   "ari": 0.2978933433567868,
+   "breach": 2.197973905472718,
+   "breach_leakers": [
+    0.006331584999436091,
+    0.05948516849798461,
+    0.010583659216662081,
+    0.05559388309696637
+   ],
+   "breach_max_other": 0.1554246635136284,
+   "leak_labels": [
+    "zzzz",
+    "zszs",
+    "zszs"
+   ],
+   "labels": [
+    "zzzzzzzzzzzzzzzzzzzzzzzzzzzzbzbzbzbz",
+    "zszszszszszszszszszszzzzzzzzbbbbbbbb",
+    "zszszszszszszszszszszzzzzzzzbbbbbzbb"
+   ]
+  },
+  "shield_01": {
+   "true_gap": 0.4239959319274149,
+   "n_seeds": 3,
+   "acc_sz": 0.3796296296296296,
+   "acc_perm": 0.6944444444444443,
+   "n_perfect": 0,
+   "ari": 0.2978933433567868,
+   "breach": 2.2758341555657435,
+   "breach_leakers": [
+    0.0038881533987512964,
+    0.06279282937587423,
+    0.00951871046209174,
+    0.0469042159274311
+   ],
+   "breach_max_other": 0.16064812682604712,
+   "leak_labels": [
+    "zzzz",
+    "zszs",
+    "zszs"
+   ],
+   "labels": [
+    "zzzzzzzzzzzzzzzzzzzzzzzzzzzzbzbzbzbz",
+    "zszszszszszszszszszszzzzzzzzbbbbbbbb",
+    "zszszszszszszszszszszzzzzzzzbbbbbzbb"
+   ]
+  },
+  "shield_02": {
+   "true_gap": 0.15026739027531733,
+   "n_seeds": 3,
+   "acc_sz": 0.3703703703703704,
+   "acc_perm": 0.7037037037037037,
+   "n_perfect": 0,
+   "ari": 0.3242233925698574,
+   "breach": 2.8036530740549384,
+   "breach_leakers": [
+    0.0024485413244141143,
+    0.08981732483880078,
+    0.0026727434538812065,
+    0.06737288194354892
+   ],
+   "breach_max_other": 0.18748976481758142,
+   "leak_labels": [
+    "zzzz",
+    "zszs",
+    "zszs"
+   ],
+   "labels": [
+    "zzzzzzzzzzzzzzzzzzzzzzzzzzzzbzbzbzbz",
+    "zszszszszszszszszszszzzzzzzzbbbbbbbb",
+    "zszszszszszszszszszszzzzzzzzbbbbbbbb"
+   ]
+  },
+  "shield_03": {
+   "true_gap": 0.3688988451775508,
+   "n_seeds": 3,
+   "acc_sz": 0.3796296296296296,
+   "acc_perm": 0.6944444444444443,
+   "n_perfect": 0,
+   "ari": 0.2978933433567868,
+   "breach": 2.237867333063248,
+   "breach_leakers": [
+    0.00527282652881141,
+    0.06170680843449161,
+    0.011322449320013472,
+    0.05809841623410028
+   ],
+   "breach_max_other": 0.15742549751549126,
+   "leak_labels": [
+    "zzzz",
+    "zszs",
+    "zszs"
+   ],
+   "labels": [
+    "zzzzzzzzzzzzzzzzzzzzzzzzzzzzbzbzbzbz",
+    "zszszszszszszszszszszzzzzzzzbbbbbbbb",
+    "zszszszszszszszszszszzzzzzzzbbbbbzbb"
+   ]
+  },
+  "shield_12": {
+   "true_gap": 0.13653369138212312,
+   "n_seeds": 3,
+   "acc_sz": 0.3796296296296296,
+   "acc_perm": 0.6944444444444443,
+   "n_perfect": 0,
+   "ari": 0.2978933433567868,
+   "breach": 2.7762383060600513,
+   "breach_leakers": [
+    0.0029863535932495022,
+    0.08609675771330272,
+    0.002623964942467083,
+    0.0671773355942648
+   ],
+   "breach_max_other": 0.18666884694215313,
+   "leak_labels": [
+    "zzzz",
+    "zszs",
+    "zszs"
+   ],
+   "labels": [
+    "zzzzzzzzzzzzzzzzzzzzzzzzzzzzbzbzbzbz",
+    "zszszszszszszszszszszzzzzzzzbbbbbbbb",
+    "zszszszszszszszszszszzzzzzzzbbbbbzbb"
+   ]
+  },
+  "shield_13": {
+   "true_gap": 0.35112908658576814,
+   "n_seeds": 3,
+   "acc_sz": 0.3796296296296296,
+   "acc_perm": 0.6944444444444443,
+   "n_perfect": 0,
+   "ari": 0.2978933433567868,
+   "breach": 2.2350562614384537,
+   "breach_leakers": [
+    0.006778142666963009,
+    0.05724436876148468,
+    0.011076268198578765,
+    0.05638351526893293
+   ],
+   "breach_max_other": 0.15783854879505843,
+   "leak_labels": [
+    "zzzz",
+    "zszs",
+    "zszs"
+   ],
+   "labels": [
+    "zzzzzzzzzzzzzzzzzzzzzzzzzzzzbzbzbzbz",
+    "zszszszszszszszszszszzzzzzzzbbbbbbbb",
+    "zszszszszszszszszszszzzzzzzzbbbbbzbb"
+   ]
+  },
+  "shield_23": {
+   "true_gap": 0.07295443069954644,
+   "n_seeds": 3,
+   "acc_sz": 0.3703703703703704,
+   "acc_perm": 0.7037037037037037,
+   "n_perfect": 0,
+   "ari": 0.3242233925698574,
+   "breach": 2.843623885701573,
+   "breach_leakers": [
+    0.0032012622977082295,
+    0.08954699993843336,
+    0.0029195457225367574,
+    0.08682494564071026
+   ],
+   "breach_max_other": 0.1861881924418806,
+   "leak_labels": [
+    "zzzz",
+    "zszs",
+    "zszs"
+   ],
+   "labels": [
+    "zzzzzzzzzzzzzzzzzzzzzzzzzzzzbzbzbzbz",
+    "zszszszszszszszszszszzzzzzzzbbbbbbbb",
+    "zszszszszszszszszszszzzzzzzzbbbbbbbb"
+   ]
+  },
+  "shield_012": {
+   "true_gap": 0.12891505558840777,
+   "n_seeds": 3,
+   "acc_sz": 0.3796296296296296,
+   "acc_perm": 0.6944444444444443,
+   "n_perfect": 0,
+   "ari": 0.2978933433567868,
+   "breach": 2.8393868072117137,
+   "breach_leakers": [
+    0.0020411410363502616,
+    0.08823506265938456,
+    0.002222911149632134,
+    0.0685268203322625
+   ],
+   "breach_max_other": 0.19149645270744897,
+   "leak_labels": [
+    "zzzz",
+    "zszs",
+    "zszs"
+   ],
+   "labels": [
+    "zzzzzzzzzzzzzzzzzzzzzzzzzzzzbzbzbzbz",
+    "zszszszszszszszszszszzzzzzzzbbbbbbbb",
+    "zszszszszszszszszszszzzzzzzzbbbbbzbb"
+   ]
+  },
+  "shield_013": {
+   "true_gap": 0.35279923790756484,
+   "n_seeds": 3,
+   "acc_sz": 0.3796296296296296,
+   "acc_perm": 0.6944444444444443,
+   "n_perfect": 0,
+   "ari": 0.2978933433567868,
+   "breach": 2.2973973201283067,
+   "breach_leakers": [
+    0.004536452646409635,
+    0.06222400449604493,
+    0.010602223419474477,
+    0.0612449009008836
+   ],
+   "breach_max_other": 0.16222587997091523,
+   "leak_labels": [
+    "zzzz",
+    "zszs",
+    "zszs"
+   ],
+   "labels": [
+    "zzzzzzzzzzzzzzzzzzzzzzzzzzzzbzbzbzbz",
+    "zszszszszszszszszszszzzzzzzzbbbbbbbb",
+    "zszszszszszszszszszszzzzzzzzbbbbbzbb"
+   ]
+  },
+  "shield_023": {
+   "true_gap": 0.06522744771961797,
+   "n_seeds": 3,
+   "acc_sz": 0.3703703703703704,
+   "acc_perm": 0.7037037037037037,
+   "n_perfect": 0,
+   "ari": 0.3242233925698574,
+   "breach": 2.8684158370994717,
+   "breach_leakers": [
+    0.002751383642986216,
+    0.08944442692613808,
+    0.002887803317657293,
+    0.08708401812988258
+   ],
+   "breach_max_other": 0.19134621921558503,
+   "leak_labels": [
+    "zzzz",
+    "zszs",
+    "zszs"
+   ],
+   "labels": [
+    "zzzzzzzzzzzzzzzzzzzzzzzzzzzzbzbzbzbz",
+    "zszszszszszszszszszszzzzzzzzbbbbbbbb",
+    "zszszszszszszszszszszzzzzzzzbbbbbbbb"
+   ]
+  },
+  "shield_123": {
+   "true_gap": 0.05380242745663111,
+   "n_seeds": 3,
+   "acc_sz": 0.3703703703703704,
+   "acc_perm": 0.7037037037037037,
+   "n_perfect": 0,
+   "ari": 0.3242233925698574,
+   "breach": 2.8545527643686293,
+   "breach_leakers": [
+    0.003179124375381296,
+    0.08633952677699153,
+    0.0027173701861901525,
+    0.08651002313191536
+   ],
+   "breach_max_other": 0.18835381847895497,
+   "leak_labels": [
+    "zzzz",
+    "zszs",
+    "zszs"
+   ],
+   "labels": [
+    "zzzzzzzzzzzzzzzzzzzzzzzzzzzzbzbzbzbz",
+    "zszszszszszszszszszszzzzzzzzbbbbbbbb",
+    "zszszszszszszszszszszzzzzzzzbbbbbbbb"
+   ]
+  },
+  "shield_0123": {
+   "true_gap": 0.04590969671644629,
+   "n_seeds": 3,
+   "acc_sz": 0.3703703703703704,
+   "acc_perm": 0.7037037037037037,
+   "n_perfect": 0,
+   "ari": 0.3242233925698574,
+   "breach": 2.8593245247043098,
+   "breach_leakers": [
+    0.0030913430978847245,
+    0.08586411711723792,
+    0.0031156111105824134,
+    0.0867412102466274
+   ],
+   "breach_max_other": 0.19099660154435316,
+   "leak_labels": [
+    "zzzz",
+    "zszs",
+    "zszs"
+   ],
+   "labels": [
+    "zzzzzzzzzzzzzzzzzzzzzzzzzzzzbzbzbzbz",
+    "zszszszszszszszszszszzzzzzzzbbbbbbbb",
+    "zszszszszszszszszszszzzzzzzzbbbbbbbb"
+   ]
+  }
+ },
+ "numpy_on_control2": {
+  "focused": {
+   "n": 48,
+   "acc_perm_mean": 0.9722222222222222,
+   "n_perfect": 0,
+   "ari_mean": 0.9092364334880741,
+   "ari_min": 0.9092364334880743,
+   "leak_labels": {
+    "ssss": 48
+   }
+  },
+  "flat": {
+   "n": 48,
+   "acc_perm_mean": 0.5,
+   "n_perfect": 0,
+   "ari_mean": 0.06887207800969596,
+   "ari_min": 0.03633516053249801,
+   "leak_labels": {
+    "zbzs": 48
+   }
+  },
+  "numpy_breach_by_option": {
+   "shield_none": 2.7504146298029375,
+   "shield_0": 2.739697753602382,
+   "shield_1": 2.722717642554296,
+   "shield_2": 2.2177866824902854,
+   "shield_3": 2.649639857066351,
+   "shield_01": 2.711863915807052,
+   "shield_02": 2.201441213656597,
+   "shield_03": 2.6388763275652884,
+   "shield_12": 2.1885401783388843,
+   "shield_13": 2.6229048055094903,
+   "shield_23": 2.115292317707773,
+   "shield_012": 2.1720878705748006,
+   "shield_013": 2.612018900833194,
+   "shield_023": 2.098932223535335,
+   "shield_123": 2.087103045647769,
+   "shield_0123": 2.0706500791635674
+  }
+ },
+ "control2_restarts": {
+  "none_s0": {
+   "best": {
+    "restart": 1,
+    "elbo": -52020.2890625,
+    "ari": 0.39087276008766275,
+    "acc_perm": 0.7222222222222222,
+    "labels": "szszszszszszszszszszssssssssbbbbbbbb"
+   },
+   "runs": [
+    {
+     "restart": 0,
+     "elbo": -54812.421875,
+     "ari": 0.19092465753424653,
+     "acc_perm": 0.6666666666666666,
+     "labels": "zzzzzzzzzzzzzzzzzzzzzzzzzzzzbzbzbzbz"
+    },
+    {
+     "restart": 1,
+     "elbo": -52020.2890625,
+     "ari": 0.39087276008766275,
+     "acc_perm": 0.7222222222222222,
+     "labels": "szszszszszszszszszszssssssssbbbbbbbb"
+    },
+    {
+     "restart": 2,
+     "elbo": -54209.15625,
+     "ari": 0.35612082670906203,
+     "acc_perm": 0.7222222222222222,
+     "labels": "zsbszszszszszszszszszzzzzzzzbbbbbbbb"
+    },
+    {
+     "restart": 3,
+     "elbo": -52127.6953125,
+     "ari": 0.2765910592380532,
+     "acc_perm": 0.6388888888888888,
+     "labels": "ssszszszszszszszszssssssssssbbbsbbbb"
+    },
+    {
+     "restart": 4,
+     "elbo": -53019.83984375,
+     "ari": 0.48027325093351086,
+     "acc_perm": 0.75,
+     "labels": "ssszssssssssssssssssssssssssbbbbbbbb"
+    }
+   ]
+  },
+  "0123_s0": {
+   "best": {
+    "restart": 1,
+    "elbo": -51438.59375,
+    "ari": 0.39087276008766275,
+    "acc_perm": 0.7222222222222222,
+    "labels": "szszszszszszszszszszssssssssbbbbbbbb"
+   },
+   "runs": [
+    {
+     "restart": 0,
+     "elbo": -53907.50390625,
+     "ari": 0.19092465753424653,
+     "acc_perm": 0.6666666666666666,
+     "labels": "zzzzzzzzzzzzzzzzzzzzzzzzzzzzbzbzbzbz"
+    },
+    {
+     "restart": 1,
+     "elbo": -51438.59375,
+     "ari": 0.39087276008766275,
+     "acc_perm": 0.7222222222222222,
+     "labels": "szszszszszszszszszszssssssssbbbbbbbb"
+    },
+    {
+     "restart": 2,
+     "elbo": -53838.5,
+     "ari": 0.39087276008766275,
+     "acc_perm": 0.7222222222222222,
+     "labels": "zszszszszszszszszszszzzzzzzzbbbbbbbb"
+    },
+    {
+     "restart": 3,
+     "elbo": -51635.4140625,
+     "ari": 0.1810493343774471,
+     "acc_perm": 0.6388888888888888,
+     "labels": "szszszszszszszszszszssssssssbsbsbsbb"
+    },
+    {
+     "restart": 4,
+     "elbo": -52312.25,
+     "ari": 0.39087276008766275,
+     "acc_perm": 0.7222222222222222,
+     "labels": "szszszszszszszszszszssssssssbbbbbbbb"
+    }
+   ]
+  }
+ }
+}

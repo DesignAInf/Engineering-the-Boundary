@@ -1,16 +1,30 @@
 cff-version: 1.2.0
-message: "If you use this work, please cite it as below."
-title: "Engineering the Boundary: Markov Blanket Design as an Inferential Advantage in Active Inference"
+message: "If you use this software, please cite the paper as below."
+title: "Self-Design in Active Inference: Introducing Markov Blanket Engineering"
 authors:
   - family-names: Possati
     given-names: Luca M.
     affiliation: University of Twente
+    orcid: "https://orcid.org/0000-0002-7110-6107"
 type: software
+version: 2.0.0
+date-released: 2026-12-06
 license: MIT
-date-released: 2026-10-04
+repository-code: "https://github.com/DesignAInf/Engineering-the-Boundary"
 keywords:
   - active inference
   - free energy principle
   - Markov blanket
-  - design
-  - ontology
+  - blanket engineering
+  - self-design
+  - structural inference
+  - dynamic Markov blanket detection
+preferred-citation:
+  type: article
+  title: "Self-Design in Active Inference: Introducing Markov Blanket Engineering"
+  authors:
+    - family-names: Possati
+      given-names: Luca M.
+      affiliation: University of Twente
+      orcid: "https://orcid.org/0000-0002-7110-6107"
+  year: 2026

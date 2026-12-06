@@ -1,3 +1,4 @@
+import os
 from paths import FIGDIR, RESDIR
 import json, sys
 import numpy as np
@@ -28,7 +29,7 @@ def phase_cell(args):
             out["BE"][0]["surprisal"], out["PA"][0]["surprisal"])
 
 if __name__ == "__main__":
-    with Pool(2) as pool:
+    with Pool(int(os.environ.get("ETB_WORKERS", "3"))) as pool:
         main = pool.map(one_seed, range(NSEED))
     metrics = ["net", "reward", "surprisal", "viab", "adds", "correctS"]
     summ = {}
@@ -97,7 +98,7 @@ if __name__ == "__main__":
     kaps = [0.0, 1.0, 3.0, 10.0, 30.0, 100.0]
     NS = 12
     jobs = [(L, k, s) for L in Ls for k in kaps for s in range(NS)]
-    with Pool(2) as pool:
+    with Pool(int(os.environ.get("ETB_WORKERS", "3"))) as pool:
         cells = pool.map(phase_cell, jobs)
     advPA = np.zeros((len(kaps), len(Ls))); advFB = np.zeros_like(advPA)
     sePA = np.zeros_like(advPA)

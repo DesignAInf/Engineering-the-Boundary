@@ -1,0 +1,37 @@
+{
+ "recruit leak (redraw)": {
+  "gain_per_step": 0.24326646559847298,
+  "K": 10,
+  "targets": 1,
+  "kappa_star_sequential": 1.7809613990992341,
+  "kappa_star_parallel": 3.548996983977095
+ },
+ "shield leak, pi=0.5 (tighten)": {
+  "gain_per_step": 0.21942518365107153,
+  "K": 10,
+  "targets": 1,
+  "kappa_star_sequential": 1.5955292061750008,
+  "kappa_star_parallel": 3.191377754766073
+ },
+ "shield leak, pi=1 (tighten)": {
+  "gain_per_step": 0.43885036730214305,
+  "K": 10,
+  "targets": 1,
+  "kappa_star_sequential": 3.3021695234611133,
+  "kappa_star_parallel": 6.482755509532146
+ },
+ "find an informative site after drift, none held (redraw)": {
+  "gain_per_step": 0.34657359027997264,
+  "K": 10,
+  "targets": 2,
+  "kappa_star_sequential": 5.375867145805063,
+  "kappa_star_parallel": 10.19720770839918
+ },
+ "find the second informative site (redraw)": {
+  "gain_per_step": 0.20273255405408225,
+  "K": 10,
+  "targets": 1,
+  "kappa_star_sequential": 1.465697642642862,
+  "kappa_star_parallel": 2.9409883108112336
+ }
+}

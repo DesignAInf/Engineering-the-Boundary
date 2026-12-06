@@ -1,0 +1,58 @@
+% Figure "agents": fixed-blanket vs blanket-engineering agent: bold panel letters,
+% sensory/active named in both panels, state-colour legend shared with fig_routes, no text below \small.
+% Designed for inclusion at 0.8\textwidth (scale ~0.8).
+\documentclass[tikz,border=2pt]{standalone}
+\usepackage{amsmath,amssymb}
+\usepackage{lmodern}
+\usetikzlibrary{positioning,arrows.meta,calc}
+\definecolor{extc}{RGB}{236,236,236}
+\definecolor{blkc}{RGB}{255,228,204}
+\definecolor{intc}{RGB}{222,222,255}
+\definecolor{strc}{RGB}{222,252,222}
+\definecolor{detc}{RGB}{0,0,170}
+\definecolor{invc}{RGB}{0,110,0}
+\begin{document}
+\begin{tikzpicture}[font=\small,
+  box/.style={draw,rounded corners=2pt,align=center,minimum width=17mm,minimum height=10mm,inner sep=2pt},
+  sw/.style={draw,rounded corners=1pt,minimum width=4mm,minimum height=3mm,inner sep=0pt},
+  arr/.style={-{Stealth[length=4pt]},thin}]
+% ---------------- (a) fixed-blanket agent
+\begin{scope}
+\node[font=\normalsize,anchor=west] at (-0.85,2.6) {\textbf{a}\ \ Fixed-blanket agent};
+\node[box,fill=extc] (e1) at (0,0.95) {external\\[1pt]$\eta$};
+\node[box,fill=blkc] (s1) at (2.6,1.75) {sensory\\[1pt]$s$};
+\node[box,fill=blkc] (a1) at (2.6,0.15) {active\\[1pt]$a$};
+\node[box,fill=intc] (i1) at (5.2,0.95) {internal\\[1pt]$\mu$};
+\draw[arr] (e1.north east) -- (s1.west);
+\draw[arr] (s1.east) -- (i1.north west);
+\draw[arr] (i1.south west) -- (a1.east);
+\draw[arr] (a1.west) -- (e1.south east);
+\node[align=center] at (2.6,-1.2) {partition $\omega_0$ fixed by the modeller:\\inference \emph{within} the blanket};
+\end{scope}
+% ---------------- (b) blanket-engineering agent
+\begin{scope}[xshift=7.9cm]
+\node[font=\normalsize,anchor=west] at (-0.85,2.6) {\textbf{b}\ \ Blanket-engineering agent};
+\node[box,fill=extc] (e2) at (0,0.95) {external\\[1pt]$\eta$};
+\node[box,fill=blkc] (s2) at (2.6,1.75) {sensory\\[1pt]$s_{\omega_t}$};
+\node[box,fill=blkc] (a2) at (2.6,0.15) {active\\[1pt]$a_{\omega_t}$};
+\node[box,fill=intc] (i2) at (5.2,0.95) {internal\\[1pt]$\mu$};
+\draw[arr] (e2.north east) -- (s2.west);
+\draw[arr] (s2.east) -- (i2.north west);
+\draw[arr] (i2.south west) -- (a2.east);
+\draw[arr] (a2.west) -- (e2.south east);
+\node[box,fill=strc,minimum width=62mm,minimum height=8mm] (str) at (2.6,-1.6)
+     {structural level:\ $q(\omega)$\ \ $\cdot$\ \ interventions $u$};
+\draw[-{Stealth[length=5pt]},semithick,detc] ($(str.north west)+(0.55,0)$) -- (e2.south)
+     node[pos=0.55,left=3pt,align=center] {detect\\(perceive $\omega$)};
+\draw[-{Stealth[length=5pt]},semithick,invc] ($(str.north east)+(-0.55,0)$) -- (i2.south)
+     node[pos=0.55,right=3pt,align=center] {invert\\(realise $\omega^\star$)};
+\draw[-{Stealth[length=5pt]},semithick,invc,dashed] (str.north -| a2) -- (a2.south);
+\end{scope}
+% ---------------- state-colour legend (same colours as the routes figure)
+\begin{scope}[yshift=-2.05cm]
+\node[sw,fill=extc] at (-0.5,0) {}; \node[anchor=west] at (-0.25,0) {exterior};
+\node[sw,fill=blkc] at (1.45,0) {}; \node[anchor=west] at (1.7,0) {blanket (boundary)};
+\node[sw,fill=intc] at (5.35,0) {}; \node[anchor=west] at (5.6,0) {interior};
+\end{scope}
+\end{tikzpicture}
+\end{document}
